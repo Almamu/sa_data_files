@@ -1,10 +1,11 @@
 # sa_data_files
 
-The text data files of GTA San Andreas PC 1.0 (`data/**/*.dat`, `*.ide`, `*.ipl`), the base for fixes to them, shipped
+Every text file of GTA San Andreas PC 1.0's data (the `.dat`, `.ide` and `.ipl` files, `handling.cfg`, the zones, the decision makers, `effects.fxp`, `stream.ini`...), the base for fixes to them, shipped
 with each release of [sa_modern](https://github.com/Almamu/sa_modern) (as [sa_scm_sources](https://github.com/Almamu/sa_scm_sources)
 is for the scripts).
 
-- **The base** is the first commit, tagged `v1.0-base`: the 217 files exactly as PC 1.0 ships them, byte for byte (CRLF
+- **The base** is tagged `pc-1.0` (the first commit, `v1.0-base`, had only the .dat/.ide/.ipl files; the second added the
+  other text files): the 269 files exactly as PC 1.0 ships them, byte for byte (CRLF
   line ends kept: `.gitattributes` turns git's text handling off). `originals.sha256` lists their sha256s, so
   `sha256sum -c originals.sha256` on the base checks them.
 - **The fixes** are the commits after the base, **one fix per pull request** (pull requests are squash-merged, each one
@@ -13,4 +14,5 @@ is for the scripts).
 - **Releases:** sa_modern pins this repository and puts the fixed files in each release archive under `data/`, to be
   copied over the game's own.
 
-Only text files are here. The binary IPLs inside `models/gta3.img` and the other archives aren't.
+Only text files are here: the binary IPLs inside `models/gta3.img`, the archives, the `.gxt` texts and the other binary
+files aren't.
