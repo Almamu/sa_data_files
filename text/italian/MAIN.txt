@@ -5431,3 +5431,4 @@
 0x19F2C53A FESZ_QQ = Vuoi davvero iniziare una nuova partita?
 0x04F79F47 FES_DAT = DATA
 0xC5AC3009 GOODBOY = Bonus buon cittadino: 50 $!
+0xCFD0AFA5 FED_VSY = SINCRONIZZAZIONE VERTICALE
