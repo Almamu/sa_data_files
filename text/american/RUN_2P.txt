@@ -1,0 +1,10 @@
+# american.gxt, table RUN_2P: 7 texts, in the file's order (TDAT)
+# each line: 0x<key hash> <key name, where known> = <text>; tools/gxt.py (sa_modern) compiles these back
+
+0xF471FF02 RUN_XX  = Player 2 : Push ~k~~GO_LEFT~ or ~k~~GO_RIGHT~ to select a character.~N~~k~~PED_SPRINT~ Select
+0xF35F52F2 RUN_06  = ~s~You can kiss the other player by standing near them and pressing ~k~~PED_ANSWER_PHONE~.
+0x8335A67D RUN_03  = ~r~Player one was killed
+0x1D5133DE RUN_04  = ~r~Player two was killed
+0x6A560348 RUN_05  = ~r~Both players were killed
+0x6D3BC751 RUN_01  = 2p Run Around
+0xF43296EB RUN_02  = ~s~Free roam around the city.

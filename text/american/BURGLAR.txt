@@ -1,0 +1,36 @@
+# american.gxt, table BURGLAR: 33 texts, in the file's order (TDAT)
+# each line: 0x<key hash> <key name, where known> = <text>; tools/gxt.py (sa_modern) compiles these back
+
+0xBA2FDC8B BURG23  = Press ~k~~VEHICLE_ENTER_EXIT~ to pick up item
+0x244B4928 BURG24  = Press ~k~~VEHICLE_ENTER_EXIT~ to put item in truck
+0x16892BF2 BURG4   = ~s~Go and offload the goods at the ~y~lockup~s~, or find a house to break into.
+0x66E3DF7D BURG1   = ~s~Get in the ~b~truck~s~ then go and offload the goods at the garage.
+0xFFEA8EC7 BURG2   = ~s~It's daylight! Not the time for home invasions! Go and offload what you've already stolen within the time limit!
+0x88EDBE51 BURG3   = TIME
+0xA9442919 BURG62  = ~r~You no longer have the ski mask.
+0x304D78A3 BURG61  = COPS
+0x23268D31         = I'll give you $~1~ for it.
+0x5421BDA7         = I'll give you $~1~ for the lot.
+0x6C671BF6 BURG50  = ~s~You have to lose the heat before you can offload the goods.
+0x1B602B60 BURG51  = CASH
+0x82697ADA BURG52  = DAYLIGHT
+0xF56E4A4C BURG53  = ~r~You are out of time, come back another night and finish the job
+0x6B0ADFEF BURG54  = Burglary missions complete: $~1~
+0x1C0DEF79 BURG55  = ~s~You have been detected!
+0xCA9DDA3E B_FAIL1 = Burglary mission ended.
+0x8504BEC3         = ~s~The ~y~exit~s~ is displayed on the radar.
+0xF2038E55 BURG57  = ~s~Take the item back to the truck.
+0x62BC93C4 BURG58  = ~s~You have ~1~ seconds to get out of the house!
+0x15BBA352 BURG59  = ~s~You have ~1~ second to get out of the house!
+0x474A4835 BURG60  = ~s~The cops are on the way!
+0xD35E1945 BURG36  = ~s~This load: ~1~ items $~1~
+0xA45929D3 BURG37  = TOTAL: ~1~ items worth $~1~
+0x43E104D4 BURG39  = ~s~This load: ~1~ item $~1~
+0x534C79BE BURG25  = Noise
+0xCA452804 BURG26  = ~s~Go and offload the goods at the ~y~lockup~s~.
+0xBD421892 BURG27  = ~s~Put the goods in the ~b~truck~s~.
+0x5AFA3595 BURG29  = ~s~Go and find a house to break into.
+0x3A3DBC70 BURG30  = ~s~Find something worth stealing.
+0x4D3A8CE6 BURG31  = ~s~Go and find a house to break into, or get in the ~b~truck~s~ and go offload what you've already stashed.
+0x757C2AB7 BURG40  = ~s~Park the truck in the ~y~lockup~s~.
+0x027B1A21 BURG41  = ~r~Burglary mission cancelled!

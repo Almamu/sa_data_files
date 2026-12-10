@@ -1,0 +1,28 @@
+# spanish.gxt, table BCESAR2: 25 texts, in the file's order (TDAT)
+# each line: 0x<key hash> <key name, where known> = <text>; tools/gxt.py (sa_modern) compiles these back
+
+0x7BFF509F         = ~z~Ey, Carl.
+0x0CF86009         = ~z~¿Cómo va, hermanita?
+0x95F131B3         = ~z~Mejor. Gracias. Has venido por mí.
+0xE2F60125         = ~z~Esto no ha terminado. Lo he hecho para cuidar de mi chica.
+0x7C929486         = ~z~^Pero ahora me voy para casa
+0x0B95A410         = ~z~y me cargo a esos camellos de mierda!
+0x929CF5AA         = ~z~Si te vuelves al barrio con esa actitud descerebrada,
+0xE59BC53C         = ~z~te van a hacer trizas.
+0x7524D8AD         = ~z~^No pienso perderte por tu estúpido orgullo de macho!
+0x0223E83B         = ~z~Tío, cálmate.
+0x62E461DE         = ~z~Ya llegará nuestra oportunidad.
+0x15E35148         = ~z~Sabemos quiénes son los putos malos, tío:
+0x8CEA00F2         = ~z~tu apestoso compadre de Grove Street, Smoke,
+0xFBED3064         = ~z~^y esos puercos de la chota, Tenpenny y Pulaski!
+0x6589A5C7         = ~z~^Smoke es un traficante, tío!
+0x128E9551         = ~z~Smoke no es de ésos. Se lía con los polis,
+0x8B87C4EB         = ~z~pero no con las drogas.
+0xFC80F47D         = ~z~¿Y cómo crees que se ha comprado esa casa nueva?
+0x6C3FE9EC         = ~z~Olvida esa gilipollez de "Grove de por vida" y despierta.
+0x1B38D97A         = ~z~Dicen que dos veces a la semana,
+0x49C9321D         = ~z~Smoke manda un coche a San Fierro
+0x3ECE028B         = ~z~y vuelve con el maletero lleno de nieve.
+0xA7C75331         = ~z~Mierda. Tengo que vigilar la autopista a San Fierro.
+0xD0C063A7         = ~z~Quizá vea algo.
+0x4EA4F604         = ~z~Quedaos aquí, volveré.

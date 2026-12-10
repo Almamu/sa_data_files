@@ -1,0 +1,15 @@
+# spanish.gxt, table COPCAR: 12 texts, in the file's order (TDAT)
+# each line: 0x<key hash> <key name, where known> = <text>; tools/gxt.py (sa_modern) compiles these back
+
+0x0C17826E C_BREIS = ~r~Sospechosos ~s~vistos por última vez en las proximidades de ~a~.
+0x61CA6685 C_BREIF = ~s~El ~r~sospechoso ~s~ha sido visto por última vez en las proximidades de ~a~.
+0x27CC02EE KILLS   = ABATIDOS
+0xCD1F8208 COPCART = ~s~Tienes ~1~ segundos para volver al vehículo policial antes de que termine la misión.
+0x78B1FC45 COPCA_T = ~s~Tienes ~1~ segundo para volver al vehículo policial antes de que termine la misión.
+0x04641C01 C_CANC  = ~r~^Misión de vigilante cancelada!
+0x05F7D469 C_TIME  = ~r~^Tu tiempo como justiciero ha terminado!
+0xA5ABDC48 C_COMP1 = Misión de vigilante nivel 12 completada: tu blindaje corporal máximo sube hasta 150%
+0x6C6DDF20 CLEVEL  = Misión de vigilante de nivel ~1~
+0xA4139808 C_PASS  = AMENAZA~n~ELIMINADA:~n~~w~~1~ $
+0xA92892FA COPTIME = TIEMPO
+0xE57567D0 COPLEVL = NIVEL

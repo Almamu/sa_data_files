@@ -1,0 +1,17 @@
+# spanish.gxt, table FTRAIN: 14 texts, in the file's order (TDAT)
+# each line: 0x<key hash> <key name, where known> = <text>; tools/gxt.py (sa_modern) compiles these back
+
+0x1C06F216 FREI_16 = Has superado el trabajo del carguero. Puedes volver a jugarlo para ganar dinero extra.
+0x5EFDAD9B FREI_X  = Misión de carga
+0x850FA3AC FREI_15 = Nivel ~1~ completado
+0xF5655723 FREI_10 = Distancia
+0x826267B5 FREI_11 = Velocidad
+0x1B6B360F FREI_12 = ~s~Si vas demasiado rápido, descarrilarás.
+0x6C6C0699 FREI_13 = ~s~Frena pronto o te pasarás la estación.
+0xF208933A FREI_14 = Tiempo
+0x0270074E FREI_02 = ~r~^Misión de carga cancelada!
+0x757737D8 FREI_03 = ~s~^Entrega el cargamento a las estaciones dentro del límite de tiempo!
+0xEB13A27B FREI_04 = Nivel de misión de carga ~1~
+0x9C1492ED FREI_05 = +~1~ segundos
+0x051DC357 FREI_06 = ~r~^No has logrado realizar la entrega!
+0x721AF3C1 FREI_07 = ^CARGAMENTO ENTREGADO! ~1~ $

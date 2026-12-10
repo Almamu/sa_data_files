@@ -1,0 +1,28 @@
+# spanish.gxt, table KICKSTT: 25 texts, in the file's order (TDAT)
+# each line: 0x<key hash> <key name, where known> = <text>; tools/gxt.py (sa_modern) compiles these back
+
+0xD8EAF990 KICK_10 = ~s~Usa la Sánchez para recoger anillas La ~g~anilla verde~s~ te vale 1 punto. La ~y~anilla ámbar~s~ te vale 2 puntos. La ~r~anilla roja~s~ te vale 3 puntos.
+0xAFEDC906 KICK_11 = ~s~Para salir del estadio, entra a pie en la zona ~r~iluminada de color rojo~s~.
+0x36E498BC KICK_12 = ~r~^Te has rajado!
+0x41E3A82A KICK_13 = ~r~^Has tardado demasiado!
+0xDF873D89 KICK_14 = ~s~Has recogido una ~g~anilla verde~s~ +1
+0xA8800D1F KICK_15 = ~s~Has recogido una ~y~anilla ámbar~s~ +2
+0x31895CA5 KICK_16 = ~s~Has recogido una ~r~anilla roja~s~ +3
+0x468E6C33 KICK_17 = 3
+0xD63171A2 KICK_18 = 2
+0xA1364134 KICK_19 = 1
+0xF3C7AA53 KICK_20 = ^YA!
+0x84C09AC5 KICK_21 = La puntuación más alta: ~1~
+0x1DC9CB7F KICK_22 = Nueva puntuación más alta: ~1~
+0x6ACEFBE9 KICK_23 = ~s~^Has batido el récord!
+0xF4AA6E4A KICK_24 = ~r~No has logrado batir el récord.
+0x83AD5EDC         = Tu puntuación: ~1~
+0x1AA40F66 KICK_26 = ~s~Anota tantos puntos como puedas.
+0x6DA33FF0 KICK_27 = ~s~Tienes ~1~ segundos para montarte en tu ~b~moto ~s~antes de que seas descalificado.
+0xFD1C2261 KICK_28 = ~s~Tienes ~1~ segundo para montarte en tu ~b~moto ~s~antes de que seas descalificado.
+0x8FD338BF KICK1_2 = ~r~^No has vuelto a la moto lo bastante rápido!
+0xFFB9CC30 KICK1_7 = ~r~^Has destrozado la moto!
+0x6F06D1A1 KICK1_8 = ^~s~Súbete a la ~b~moto~s~!
+0x2B02FCD2 KICK1_T = TIEMPO
+0x16DA6905         = ~s~Completa el recorrido tan rápido como puedas.
+0x88BEFCA6         = ~s~^Bien hecho!

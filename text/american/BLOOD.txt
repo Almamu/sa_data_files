@@ -1,0 +1,15 @@
+# american.gxt, table BLOOD: 12 texts, in the file's order (TDAT)
+# each line: 0x<key hash> <key name, where known> = <text>; tools/gxt.py (sa_modern) compiles these back
+
+0x802CD0A7 BLOD_10 = ~s~The overall time starts at 30 seconds and counts down.
+0xF72BE031 BLOD_11 = ~s~The current Target Time to win the Blood Ring is 1 min.
+0x6E22B18B BLOD_12 = ~s~The current Target Time to win the Blood Ring is ~1~ mins.
+0xEE30D170 BLOD_01 = ~s~Drive through the checkpoints to increase your overall time.
+0x773980CA BLOD_02 = ~s~You will lose if your overall time reaches zero.
+0x003EB05C BLOD_03 = ~s~Get your overall time above the Target Time to win!
+0x9E5A25FF         = ~s~Pick up car upgrades to increase your chances of winning.
+0xE95D1569 BLOD_05 = ~r~You ran out of time!
+0x705444D3 BLOD_06 = Results
+0x07537445 BLOD_07 = New Best Time (mins):
+0x97EC69D4 BLOD_08 = Cars Destroyed:
+0xE0EB5942 BLOD_09 = ~1~

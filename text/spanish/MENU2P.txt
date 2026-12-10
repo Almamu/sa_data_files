@@ -1,0 +1,33 @@
+# spanish.gxt, table MENU2P: 30 texts, in the file's order (TDAT)
+# each line: 0x<key hash> <key name, where known> = <text>; tools/gxt.py (sa_modern) compiles these back
+
+0x5896EB62         = Usa ~k~~GO_FORWARD~ y ~k~~GO_BACK~ para seleccionar una opción.~N~~k~~PED_SPRINT~ Seleccionar~N~~k~~VEHICLE_ENTER_EXIT~ Salir Pulsa ~k~~PED_LOOKBEHIND~ para empezar el modo desafío.
+0xBB858A84 MENU_65 = Mata a ~1~ peatones en ~1~ minuto y ~1~ segundos.
+0x8005A42D MENU_49 = ~r~^Ambos jugadores están muertos!
+0x558BEBA8 MENU_67 = Nivel superado
+0x52E62FB1 MENU_63 = Destruye ~1~ vehículos en ~1~ minuto.
+0xCC82BA12 MENU_64 = Destruye ~1~ vehículos en ~1~ minutos.
+0xCBEF7E0B         = Mata ~1~ peatones en ~1~ minuto.
+0xBCE84E9D MENU_61 = Destruye ~1~ motos en ~1~ minuto.
+0x25E11F27 MENU_62 = Dispara a ~1~ peatones en ~1~ minuto.
+0x67BD892A MENU_47 = ~r~El jugador uno ha muerto.
+0xF70294BB MENU_48 = ~r~El jugador dos ha muerto.
+0xE0C22DC8 MENU_50 = ~r~^No has conseguido abatir bastantes a tiempo!
+0x84AEE8CC MENU_10 = Peatones
+0xF3A9D85A MENU_11 = ~1~
+0x8A7560FE MENU_18 = Sí
+0xFD725068 MENU_19 = No
+0x46E01E3A MENU_26 = Ped limit
+0x31E72EAC MENU_27 = Bike limit
+0xA158333D MENU_28 = Car limit
+0xD65F03AB MENU_29 = Límite de tiempo
+0xB6988A4E MENU_30 = ~1~ minutos
+0xC19FBAD8 MENU_31 = ~1~ minuto
+0x2F91DBF4 MENU_33 = Peatones: ~1~
+0xB1F54E57 MENU_34 = ~1~
+0x5FFB2F7B MENU_36 = Mata a ~1~ peatones en ~1~ minutos.
+0xB843027C MENU_38 = Destruye ~1~ motos en ~1~ minutos.
+0x8EDE2C1F MENU_41 = Coches: ~1~
+0x17D77DA5 MENU_42 = Motos ~1~
+0x89B3E806 MENU_45 = NIVEL ~1~
+0x10BAB9BC MENU_46 = Dispara a ~1~ peatones en ~1~ minutos.

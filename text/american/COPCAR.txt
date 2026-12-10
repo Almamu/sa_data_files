@@ -1,0 +1,15 @@
+# american.gxt, table COPCAR: 12 texts, in the file's order (TDAT)
+# each line: 0x<key hash> <key name, where known> = <text>; tools/gxt.py (sa_modern) compiles these back
+
+0x0C17826E C_BREIS = ~r~Suspects ~s~last seen in the vicinity of ~a~.
+0x61CA6685 C_BREIF = ~r~Suspect ~s~last seen in the vicinity of ~a~.
+0x27CC02EE KILLS   = KILLS
+0xCD1F8208 COPCART = ~s~You have ~1~ seconds to return to a police vehicle before the mission ends.
+0x78B1FC45 COPCA_T = ~s~You have ~1~ second to return to a police vehicle before the mission ends.
+0x04641C01 C_CANC  = ~r~Vigilante mission cancelled!
+0x05F7D469 C_TIME  = ~r~Your time as a law enforcer is over!
+0xA5ABDC48 C_COMP1 = Vigilante mission level 12 complete: Your max Body Armor increased to 150%
+0x6C6DDF20 CLEVEL  = Vigilante Mission Level ~1~
+0xA4139808 C_PASS  = THREAT~n~ELIMINATED:~n~~w~$~1~
+0xA92892FA COPTIME = TIME LEFT
+0xE57567D0 COPLEVL = LEVEL

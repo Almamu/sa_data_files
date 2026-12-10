@@ -1,0 +1,17 @@
+# spanish.gxt, table SYN6: 14 texts, in the file's order (TDAT)
+# each line: 0x<key hash> <key name, where known> = <text>; tools/gxt.py (sa_modern) compiles these back
+
+0xC5E5C691 SYN6_20 = ~s~Ve a la autopista y derriba ese ~r~helicóptero~s~.
+0x80D49485 SYN6_01 = ~s~Toreno va a subir a un helicóptero en un ~y~helipuerto~s~ cercano. Ve a allí y detenlo.
+0x19DDC53F SYN6_02 = ~s~Los hombres de Toreno disponen de ~g~armamento pesado~s~. ^Hazte con él!
+0x6EDAF5A9 SYN6_03 = ^~s~El helicóptero está volando! ^Coge ese ~g~lanzacohetes~s~ para derribarlo!
+0xF0BE600A SYN6_04 = ~s~ ^Sigue a ese ~r~helicóptero~s~ y derríbalo! ^Usa cualquier medio necesario!
+0x87B9509C SYN6_05 = Helicóptero
+0x1EB00126 SYN6_06 = ~r~^No has logrado destruir el helicóptero!
+0x69B731B0 SYN6_07 = ^~s~Es una emboscada! ^No dejes que ese ~r~helicóptero~s~ escape!
+0xF9082C21 SYN6_08 = ~r~^Demasiado tarde! ^El helicóptero de Toreno ya está muy lejos!
+0x8E0F1CB7 SYN6_09 = ~s~Excelente. Toreno no puede haber sobrevivido a esa bola de fuego.
+0xEEC89552 SYN6_10 = ~r~^Toreno te ha engañado! ^Se ha largado y estás en un lío!
+0x99CFA5C4 SYN6_11 = ^~s~Persigue al ~r~helicóptero~s~ y usa el lanzacohetes para destruirlo!
+0x00C6F47E SYN6_12 = ^~s~El ~r~helicóptero~s~ de Toreno se está alejando demasiado! ^No te retrases!
+0x77C1C4E8 SYN6_13 = ~s~Bien. Acércate al ~r~helicóptero~s~ y derríbalo.

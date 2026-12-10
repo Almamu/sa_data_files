@@ -1,0 +1,26 @@
+# spanish.gxt, table LOWR: 23 texts, in the file's order (TDAT)
+# each line: 0x<key hash> <key name, where known> = <text>; tools/gxt.py (sa_modern) compiles these back
+
+0x91E8C57A LOW_37  = ~k~~PED_JUMPING~ Aumentar la apuesta~N~~k~~PED_FIREWEAPON~ Rebajar la apuesta~N~~k~~PED_SPRINT~ Continuar~N~~k~~VEHICLE_ENTER_EXIT~ Salir
+0x4DD0C6D4         = Usa los controles especiales para activar la hidráulica del coche.
+0xFFF4C4AD LOW_26  = Empuja los controles de suspensión en la dirección indicada.
+0x88F3F43B         = Intenta de mover la suspensión al ritmo con la música.
+0x0157D8EB LOW_38  = ~s~Necesitas ~1~ $ para competir.
+0xCDC2A62F LOW_06  = ^Tú otra vez!
+0xBAC596B9 LOW_07  = Escoge tu apuesta
+0x2A7A8B28         = Esta vez no voy a perder.
+0x11FAA581         = ^Bonito buga! ¿Puedo unirme a ti en esto?
+0x66FD9517         = Tienes que mover la suspensión hidráulica al ritmo de la música.
+0x184CE9AA         = Toma mi dinero entonces, zorra.
+0x6F4BD93C         = Si quieres repetir, hay un contacto en el puesto de tacos, él te dirá donde y cuando.
+0x0F8C50D9         = Has estado fatal.
+0x788B604F         = Vuelve cuando estés listo para perder más dinero.
+0xBDA852A0         = ~s~Dirígete a la ~y~reunión lowrider~s~.
+0x23CCC703 LOW_04  = ~r~La reunión se ha disuelto porque has atacado a un miembro del grupo.
+0x54CBF795         = ~s~Necesitas un coche con suspensión hidráulica para competir.
+0x8F9E3022         = ~s~Vuelve al ~b~lowrider~s~.
+0xE18231F5 LOW_32  = ~r~La reunión se disuelve porque has enredado con un coche ajeno.
+0x96850163 LOW_33  = ~r~Has perdido el desafío lowrider.
+0x08E194C0 LOW_34  = ~r~Tu lowrider es historia.
+0x7FE6A456 LOW_35  = ~r~La reunión lowrider se ha disuelto.
+0xE6EFF5EC LOW_36  = ~s~Necesitas un lowrider con suspensión hidráulica.

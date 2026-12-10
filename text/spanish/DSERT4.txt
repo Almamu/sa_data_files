@@ -1,0 +1,33 @@
+# spanish.gxt, table DSERT4: 30 texts, in the file's order (TDAT)
+# each line: 0x<key hash> <key name, where known> = <text>; tools/gxt.py (sa_modern) compiles these back
+
+0x04BDBB46         = ~z~^Increíble!
+0x73BA8BD0         = ~z~¿Qué pasa ahora?
+0xEAB3DA6A         = ~z~Esta historia. Todo mentiras.
+0x9DB4EAFC         = ~z~Que Hitler se suicidó y que lanzamos bombas nucleares en Japón.
+0x03D07F5F         = ~z~Y la gente se cree esta mierda. Jesús.
+0x74D74FC9         = ~z~Imagino que así dormirán mejor.
+0xEDDE1E73         = ~z~Ey, tío. ¿Qué querías?
+0x9AD92EE5         = ~z~¿Vas a liberar a mi hermano?
+0x0A663374         = ~z~No. Ahora no.
+0x7D6103E2         = ~z~Tengo noticias para tí. Te dije eso para que hicieses algo por mí.
+0x1DA68A07         = ~z~Pero vamos a cuidar de él.
+0x6AA1BA91         = ~z~Porque lo necesito vivo tanto como tú.
+0xF3A8EB2B         = ~z~Oh, gracias.
+0x84AFDBBD         = ~z~Después de lo que has hecho por mí, ya eres como un profesional.
+0x1ACB4E1E         = ~z~Unos agentes dobles en Panamá quieren poner precio a tu cabeza.
+0x6DCC7E88         = ~z~Un espía ruso pide autorización para interrogarte,
+0xF4C52F32         = ~z~al estilo ruso: con electrodos en los genitales. Te gustaría.
+0x83C21FA4         = ~z~^Eso no me gustaría nada! ^Déjame en paz!
+0x137D0235         = ~z~-Me metes en problemas.~n~ -No te preocupes.
+0x368BD9C4         = ~z~Los rusos tienen cosas más importantes que tus genitales de las que preocuparse.
+0x418CE952         = ~z~Todo el país se les ha ido a la mierda.
+0xD885B8E8         = ~z~Intentamos impedirlo, pero ese idiota de Gorbachov regaló las joyas de la corona.
+0xAF82887E         = ~z~Pero bueno, tuvieron a su chico en la Casa Blanca. Eso estuvo bien.
+0x31E61DDD         = ~z~¿Cómo?
+0x46E12D4B         = ~z~Necesito que compres una propiedad.
+0xDFE87CF1         = ~z~No debería costar mucho. Ofréceles un dólar.
+0xA8EF4C67         = ~z~Si te dan problemas, mátalos.
+0x385051F6         = ~z~Y pronto empezarás a hacer trabajos serios para mí.
+0x4F576160         = ~z~No mariconadas de éstas.
+0x2F90E885         = ~z~Tío, eres un cabrón.
