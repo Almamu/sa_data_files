@@ -1,0 +1,34 @@
+# german.gxt, table DSERT4: 31 texts, in the file's order (TDAT)
+# each line: 0x<key hash> <key name, where known> = <text>; tools/gxt.py (sa_modern) compiles these back
+
+0x04BDBB46         = ~z~Das gibt's doch nicht!
+0x73BA8BD0         = ~z~Was denn, Toreno?
+0xEAB3DA6A         = ~z~Na, die Geschichte. Alles Lügen!
+0x9DB4EAFC         = ~z~Hitler soll sich umgebracht und wir sollen Atombomben auf Japan geworfen haben.
+0x03D07F5F         = ~z~Und die Leute glauben so einen Scheiß. Himmel!
+0x74D74FC9         = ~z~Tja, wenn sie dadurch nachts besser schlafen.
+0xEDDE1E73         = ~z~Was wolltest du von mir?
+0x9AD92EE5         = ~z~Befreist du jetzt meinen Bruder?
+0x0A663374         = ~z~Nein. Nicht jetzt.
+0x7D6103E2         = ~z~Überraschung - Das hab ich nur gesagt, damit du was für mich erledigst.
+0x1DA68A07         = ~z~Aber das Schockierende ist, dass wir schon auf ihn aufpassen werden.
+0x6AA1BA91         = ~z~Auch mir nützt er tot nichts.
+0xF3A8EB2B         = ~z~Oh, danke.
+0x84AFDBBD         = ~z~Nach allem, was du für mich getan hast, bist du fast als Profi bekannt.
+0x1ACB4E1E         = ~z~Ein paar Doppelagenten in Panama wollen ein Kopfgeld auf dich aussetzen.
+0x6DCC7E88         = ~z~Ein russischer Spion - klein, fett, typisch für die Sorte - wartet auf die Genehmigung, dich zu verhören.
+0xF4C52F32         = ~z~Auf die russische Art. Mit Klammern an den Genitalien. Schönes Gefühl, würde dir gefallen.
+0x83C21FA4         = ~z~Das ist nicht cool, Mann! Lass mich bloß in Ruhe.
+0x137D0235         = ~z~- Du willst mich wohl verarschen.~n~- Bleib ganz locker.
+0x647A32A3         = ~z~Bleib ganz locker.
+0x368BD9C4         = ~z~Glaub mir, die Russen haben größere Sorgen als deine Genitalien.
+0x418CE952         = ~z~Das ganze Land hat abgekackt.
+0xD885B8E8         = ~z~Wir haben versucht, es zu verhindern, aber Gorbatschow, dieser Idiot mit dem Muttermal auf der Stirn, hat die Kronjuwelen verscherbelt.
+0xAF82887E         = ~z~Aber trotzdem haben sie ihren Jungen ins Weiße Haus gebracht...
+0x31E61DDD         = ~z~Und? Was soll ich machen?
+0x46E12D4B         = ~z~Hör zu, du musst ein Objekt kaufen.
+0xDFE87CF1         = ~z~Sollte nicht allzu teuer sein. Biete ihnen einen Dollar.
+0xA8EF4C67         = ~z~Wenn sie aufmucken, schaff sie aus dem Weg.
+0x385051F6         = ~z~Du musst endlich mal richtige Arbeit für mich leisten.
+0x4F576160         = ~z~Du hast lang genug die Mädchenjobs erledigt.
+0x2F90E885         = ~z~Mann, du bist ein Arsch.

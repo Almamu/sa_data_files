@@ -1,0 +1,10 @@
+# french.gxt, table RUN_2P: 7 texts, in the file's order (TDAT)
+# each line: 0x<key hash> <key name, where known> = <text>; tools/gxt.py (sa_modern) compiles these back
+
+0xF471FF02 RUN_XX  = Joueur 2_: appuie sur ~k~~GO_LEFT~ ou ~k~~GO_RIGHT~ pour sélectionner un personnage.~N~~k~~PED_SPRINT~ Sélectionner
+0xF35F52F2 RUN_06  = ~s~Pour embrasser l'autre joueur, place-toi à ses côtés et appuie sur ~k~~PED_ANSWER_PHONE~.
+0x8335A67D RUN_03  = ~r~Le joueur 1 s'est fait buter.
+0x1D5133DE RUN_04  = ~r~Le joueur 2 s'est fait buter.
+0x6A560348 RUN_05  = ~r~Les deux joueurs se sont fait buter.
+0x6D3BC751 RUN_01  = 2 joueurs Mode Libre
+0xF43296EB RUN_02  = ~s~Tu peux zoner librement en ville.

@@ -1,0 +1,18 @@
+# french.gxt, table AMBULAE: 15 texts, in the file's order (TDAT)
+# each line: 0x<key hash> <key name, where known> = <text>; tools/gxt.py (sa_modern) compiles these back
+
+0xDC3AAC4D A_COMP3 = ~s~Ta santé maximale a été augmentée_!
+0x8B95249E ALEV    = NIVEAU
+0x695FE63A AMBTIME = TEMPS RESTANT
+0x98F06848 ATUTOR2 = ~s~Conduis PRUDEMMENT les ~b~patients~s~ à l'~y~hôpital~s~. Chaque choc réduit leurs chances de survie.
+0xC7D43987 A_FULL  = ~s~L'ambulance est pleine_!
+0x627C9119 A_FAIL2 = ~r~Ta lenteur a été fatale au malade_!
+0x157BA18F A_FAIL3 = ~r~Le malade est mort_!
+0xE9DB3903 A_PASS  = Hors de danger_!
+0xAB3D9CDB A_COMP2 = Désormais, tu es infatigable_!
+0x49ACBD0A A_CANC  = ~r~Mission Ambulance annulée_!
+0x21A57E2B ALEVEL  = Mission Ambulance niveau ~1~
+0xFB75C0A3 A_FAIL1 = Fin de la mission Ambulance
+0x36718721 A_SAVES = PERSONNES SAUVEES_: ~1~
+0x3234CD61 A_COMP1 = Missions Ambulance achevées_: ~1~$
+0x3B974819 AMBSEAT = Sièges libres

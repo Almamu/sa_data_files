@@ -1,0 +1,34 @@
+# italian.gxt, table DSERT4: 31 texts, in the file's order (TDAT)
+# each line: 0x<key hash> <key name, where known> = <text>; tools/gxt.py (sa_modern) compiles these back
+
+0x04BDBB46         = ~z~È incredibile!
+0x73BA8BD0         = ~z~Cosa c'è, Toreno?
+0xEAB3DA6A         = ~z~La storia. Sono solo balle.
+0x9DB4EAFC         = ~z~Dice che Hitler si è suicidato e che noi abbiamo lanciato l'atomica sul Giappone.
+0x03D07F5F         = ~z~E la gente ci crede. Cristo!
+0x74D74FC9         = ~z~Forse queste balle aiutano a dormire meglio la notte.
+0xEDDE1E73         = ~z~Cosa volevi?
+0x9AD92EE5         = ~z~Farai liberare mio fratello?
+0x0A663374         = ~z~No. Non ora.
+0x7D6103E2         = ~z~Te l'ho detto perché volevo farti fare una cosa.
+0x1DA68A07         = ~z~Comunque, avremo buona cura di lui.
+0x6AA1BA91         = ~z~Anch'io lo voglio vivo, come te.
+0xF3A8EB2B         = ~z~Grazie.
+0x84AFDBBD         = ~z~Dopo ciò che hai fatto per me,
+0x1ACB4E1E         = ~z~alcuni agenti infiltrati a Panama vogliono mettere una taglia sulla tua testa.
+0x6DCC7E88         = ~z~Una spia russa ha chiesto di poterti interrogare:
+0xF4C52F32         = ~z~elettrodi sui genitali. Non è male, ti piacerebbe.
+0x83C21FA4         = ~z~Merda santissima! Stammi lontano, capito?
+0x137D0235         = ~z~- Tu sei pericoloso.~n~- Non preoccuparti.
+0x647A32A3         = ~z~Non preoccuparti.
+0x368BD9C4         = ~z~I russi devono pensare a cose più importanti dei tuoi genitali.
+0x418CE952         = ~z~L'intero paese è finito in merda.
+0xD885B8E8         = ~z~Abbiamo cercato di evitarlo, ma quell'idiota di Gorbaciov ha dato via i gioielli della corona.
+0xAF82887E         = ~z~Comunque, hanno ancora il loro uomo alla Casa Bianca...
+0x31E61DDD         = ~z~Cosa vuoi da me?
+0x46E12D4B         = ~z~Devi comprarmi una certa proprietà.
+0xDFE87CF1         = ~z~Non dovrebbe essere cara. Offri un dollaro.
+0xA8EF4C67         = ~z~Se ti fanno storie, ammazzali.
+0x385051F6         = ~z~Presto avrò bisogno che tu faccia qualcosa di serio per me.
+0x4F576160         = ~z~Ne ho abbastanza di queste minchiate. Sparisci!
+0x2F90E885         = ~z~Cazzo, sei proprio fuso.

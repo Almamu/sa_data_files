@@ -1,0 +1,17 @@
+# french.gxt, table SYN6: 14 texts, in the file's order (TDAT)
+# each line: 0x<key hash> <key name, where known> = <text>; tools/gxt.py (sa_modern) compiles these back
+
+0xC5E5C691 SYN6_20 = ~s~Va sur la freeway et descends-moi cet ~r~hélico~s~.
+0x80D49485 SYN6_01 = ~s~Toreno grimpe dans un hélico sur un ~y~héliport~s~ du coin. Va là-bas et arrête-le_!
+0x19DDC53F SYN6_02 = ~s~Les mecs de Toreno ont des ~g~armes lourdes~s~. Choure leur arsenal_!
+0x6EDAF5A9 SYN6_03 = ~s~L'hélico a décollé_! Chope le ~g~lance-roquettes~s~ pour l'abattre_!
+0xF0BE600A SYN6_04 = ~s~ Suis cet ~r~hélico~s~ et descends-le_! Par tous les moyens_!
+0x87B9509C SYN6_05 = Etat de l'hélico_:
+0x1EB00126 SYN6_06 = ~r~T'as pas abattu l'hélico_!
+0x69B731B0 SYN6_07 = ~s~C'est une embuscade_! Empêche cet ~r~hélico~s~ de se barrer_!
+0xF9082C21 SYN6_08 = ~r~Trop tard_! L'hélico de Toreno est hors de portée maintenant_!
+0x8E0F1CB7 SYN6_09 = ~s~Excellent. Toreno a pas pu survivre à ça.
+0xEEC89552 SYN6_10 = ~r~Toreno t'a baisé_! Il s'est tiré et t'es dans la merde_!
+0x99CFA5C4 SYN6_11 = ~s~Poursuis l'~r~hélico~s~ et descends-le avec le lance-roquettes_!
+0x00C6F47E SYN6_12 = ~s~L'~r~hélico~s~ de Toreno est en train de se tirer_! Le lâche pas_!
+0x77C1C4E8 SYN6_13 = ~s~Très bien. Rapproche-toi de l'~r~hélico~s~ et descends-le_!

@@ -1,0 +1,10 @@
+# italian.gxt, table RUN_2P: 7 texts, in the file's order (TDAT)
+# each line: 0x<key hash> <key name, where known> = <text>; tools/gxt.py (sa_modern) compiles these back
+
+0xF471FF02 RUN_XX  = Giocatore 2 : Usa ~k~~GO_LEFT~ o ~k~~GO_RIGHT~ per scegliere un personaggio.~N~~k~~PED_SPRINT~ Seleziona
+0xF35F52F2 RUN_06  = ~s~Puoi baciare l'altro giocatore avvicinandoti e premendo ~k~~PED_ANSWER_PHONE~.
+0x8335A67D RUN_03  = ~r~Il giocatore 1 è stato ucciso
+0x1D5133DE RUN_04  = ~r~Il giocatore 2 è stato ucciso
+0x6A560348 RUN_05  = ~r~Entrambi i giocatori sono stati uccisi
+0x6D3BC751 RUN_01  = Giro di ricognizione
+0xF43296EB RUN_02  = ~s~Gira liberamente per la città.

@@ -1,0 +1,17 @@
+# french.gxt, table FTRAIN: 14 texts, in the file's order (TDAT)
+# each line: 0x<key hash> <key name, where known> = <text>; tools/gxt.py (sa_modern) compiles these back
+
+0x1C06F216 FREI_16 = La mission Train de marchandises a été réussie. Tu peux la rejouer pour te faire plus de thunes.
+0x5EFDAD9B FREI_X  = Mission Train de marchandises
+0x850FA3AC FREI_15 = Niveau ~1~ terminé
+0xF5655723 FREI_10 = Distance
+0x826267B5 FREI_11 = Vitesse
+0x1B6B360F FREI_12 = ~s~Va pas trop vite ou tu risques de dérailler.
+0x6C6C0699 FREI_13 = ~s~Commence à freiner tôt ou tu rateras la gare.
+0xF208933A FREI_14 = Temps
+0x0270074E FREI_02 = ~r~Missions Train de marchandises annulées_!
+0x757737D8 FREI_03 = ~s~Livre le chargement aux stations dans le temps imparti_!
+0xEB13A27B FREI_04 = Mission Train de marchandises Niveau ~1~
+0x9C1492ED FREI_05 = +~1~ Secondes
+0x051DC357 FREI_06 = ~r~Tu as raté ta livraison_!
+0x721AF3C1 FREI_07 = CHARGEMENT LIVRE_! ~1~$

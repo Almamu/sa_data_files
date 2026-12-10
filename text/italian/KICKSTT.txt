@@ -1,0 +1,28 @@
+# italian.gxt, table KICKSTT: 25 texts, in the file's order (TDAT)
+# each line: 0x<key hash> <key name, where known> = <text>; tools/gxt.py (sa_modern) compiles these back
+
+0xD8EAF990 KICK_10 = ~s~Usa la Sanchez per passare sulle mete. La ~g~meta verde~s~ vale 1 punto. La ~y~meta ambra~s~ vale 2 punti. La ~r~meta rossa~s~ vale 3 punti.
+0xAFEDC906 KICK_11 = ~s~Per abbandonare lo stadio, raggiungi a piedi la zona con il ~r~segnale rosso~s~.
+0x36E498BC KICK_12 = ~r~Ti sei ritirato!
+0x41E3A82A KICK_13 = ~r~Ci hai messo troppo tempo!
+0xDF873D89 KICK_14 = ~s~Hai raccolto una ~g~meta verde~s~ +1
+0xA8800D1F KICK_15 = ~s~Hai raccolto una ~g~meta ambra~s~ +2
+0x31895CA5 KICK_16 = ~s~Hai raccolto una ~g~meta rossa~s~ +3
+0x468E6C33 KICK_17 = 3
+0xD63171A2 KICK_18 = 2
+0xA1364134 KICK_19 = 1
+0xF3C7AA53 KICK_20 = VIA!
+0x84C09AC5 KICK_21 = Il record ~1~
+0x1DC9CB7F KICK_22 = Nuovo record ~1~
+0x6ACEFBE9 KICK_23 = ~s~Hai battuto il record!
+0xF4AA6E4A KICK_24 = ~r~Non sei riuscito a battere il record!
+0x83AD5EDC         = Il tuo punteggio ~1~
+0x1AA40F66 KICK_26 = ~s~Raccogli più punti possibili!
+0x6DA33FF0 KICK_27 = ~s~Hai ~1~ secondi per tornare sulla tua ~b~moto~s~ prima di essere squalificato.
+0xFD1C2261 KICK_28 = ~s~Hai ~1~ secondo per tornare sulla tua ~b~moto~s~ prima di essere squalificato.
+0x8FD338BF KICK1_2 = ~r~Non sei tornato alla moto abbastanza in fretta!
+0xFFB9CC30 KICK1_7 = ~r~Ha distrutto la motocicletta!
+0x6F06D1A1 KICK1_8 = ~s~Sali sulla ~b~moto~s~!
+0x2B02FCD2 KICK1_T = TEMPO
+0x16DA6905         = ~s~Completa il percorso il più velocemente possibile.
+0x88BEFCA6         = ~s~Ben fatto!

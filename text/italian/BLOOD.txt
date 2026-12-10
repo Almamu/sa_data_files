@@ -1,0 +1,15 @@
+# italian.gxt, table BLOOD: 12 texts, in the file's order (TDAT)
+# each line: 0x<key hash> <key name, where known> = <text>; tools/gxt.py (sa_modern) compiles these back
+
+0x802CD0A7 BLOD_10 = ~s~Il conto alla rovescia inizia a 30 secondi.
+0xF72BE031 BLOD_11 = ~s~Il tempo limite per vincere il Blood Ring è di 1 minuto.
+0x6E22B18B BLOD_12 = ~s~Il tempo limite per vincere il Blood Ring è di ~1~ minuti.
+0xEE30D170 BLOD_01 = ~s~Guida attraverso i checkpoint per aumentare il tempo totale.
+0x773980CA BLOD_02 = ~s~Perdi se il tuo tempo totale raggiunge lo zero.
+0x003EB05C BLOD_03 = ~s~Per vincere, mantieni il tuo tempo complessivo sopra quello previsto!
+0x9E5A25FF         = ~s~Raccogli degli auto accessori per aumentare le tue possibilità di vittoria.
+0xE95D1569 BLOD_05 = ~r~Hai esaurito il tempo!
+0x705444D3 BLOD_06 = Risultati
+0x07537445 BLOD_07 = Nuovo record (min):
+0x97EC69D4 BLOD_08 = Auto distrutte:
+0xE0EB5942 BLOD_09 = ~1~

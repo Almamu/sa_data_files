@@ -1,0 +1,7 @@
+# italian.gxt, table DOCKCR: 4 texts, in the file's order (TDAT)
+# each line: 0x<key hash> <key name, where known> = <text>; tools/gxt.py (sa_modern) compiles these back
+
+0x1C395BB5         = ~s~Ferma le navi che trasportano droga prima che entrino nel porto.
+0x85300A0F         = ~s~Usa la gru per ricoprirle di merda.
+0xF2373A99         = Navi fermate: ~1~
+0x6C53AF3A         = Guadagni ~1~$

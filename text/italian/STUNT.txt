@@ -1,0 +1,15 @@
+# italian.gxt, table STUNT: 12 texts, in the file's order (TDAT)
+# each line: 0x<key hash> <key name, where known> = <text>; tools/gxt.py (sa_modern) compiles these back
+
+0x121D8996 STUNT_8 = ~s~Hai ~1~ secondo per tornare sul tuo ~b~veicolo~s~.
+0xD181B82A STUNTPT = MISSIONE COMPLETATA!~n~~w~TEMPO ~1~:~1~
+0x2CE34150 STUNTPN = MISSIONE COMPLETATA!~n~~w~NUOVO RECORD ~1~:~1~
+0xFF32D86F STUNTT0 = MISSIONE COMPLETATA!~n~~w~TEMPO ~1~:0~1~
+0x4F1F22B4 STUNTN0 = MISSIONE COMPLETATA!~n~~w~NUOVO RECORD ~1~:0~1~
+0x6BC13132 STUNT_1 = ~s~Hai ~1~ secondi per tornare al tuo ~b~veicolo~s~.
+0xF2C86088 STUNT_2 = TEMPO RIMASTO
+0x85CF501E STUNT_3 = ~s~+~1~ secondi
+0x1BABC5BD STUNT_4 = ~r~Hai lasciato il veicolo.
+0x6CACF52B STUNT_5 = ~r~Hai distrutto il veicolo!
+0xF5A5A491 STUNT_6 = ~s~Raggiungi tutti i ~r~checkpoint~s~ prima dello scadere del tempo.
+0x82A29407 STUNT_7 = ~r~Il tempo è scaduto!

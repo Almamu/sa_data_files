@@ -1,0 +1,28 @@
+# german.gxt, table BCESAR2: 25 texts, in the file's order (TDAT)
+# each line: 0x<key hash> <key name, where known> = <text>; tools/gxt.py (sa_modern) compiles these back
+
+0x7BFF509F         = ~z~Hey, Carl.
+0x0CF86009         = ~z~Wie geht's dir, Schwesterchen?
+0x95F131B3         = ~z~Besser. Danke. Du hast viel für mich getan.
+0xE2F60125         = ~z~Es ist noch nicht vorbei, Mann. Ich hab das getan, um für meine Frau zu sorgen.
+0x7C929486         = ~z~Aber jetzt fahre ich sofort wieder heim
+0x0B95A410         = ~z~und lege ein paar verdammte Drogendealer um!
+0x929CF5AA         = ~z~Sieh mal, wenn du in den Chicano-Vierteln einläufst, um den Helden zu markieren,
+0xE59BC53C         = ~z~kriegen sie dich am Arsch.
+0x7524D8AD         = ~z~Und ich will dich nicht wegen so einer Macho-Scheiße verlieren!
+0x0223E83B         = ~z~Hey, beruhige dich, Mann.
+0x62E461DE         = ~z~Das wird alles erledigt, wenn die Zeit reif ist.
+0x15E35148         = ~z~Wir wissen bereits, wer hier die verdammten Schurken sind, Mann.
+0x8CEA00F2         = ~z~Dein stinkender Grove-Street-Bruder Smoke
+0xFBED3064         = ~z~und diese Bullenschweine Tenpenny und Pulaski!
+0x6589A5C7         = ~z~Smoke ist ein Dealer, Mann!
+0x128E9551         = ~z~Nein, nein, nicht Smoke. Er lässt sich vielleicht mit den CRASH-Bullen ein,
+0x8B87C4EB         = ~z~aber er dealt nicht mit Crack.
+0xFC80F47D         = ~z~Ach komm, CJ! Was glaubst du, wie er zu dem neuen Haus gekommen ist?
+0x6C3FE9EC         = ~z~Vergiss diesen Loyalitäts-Bullshit und sieh dich mal um.
+0x1B38D97A         = ~z~Man sagt, zweimal die Woche
+0x49C9321D         = ~z~schickt Smoke einen Wagen nach San Fierro,
+0x3ECE028B         = ~z~und bei der Rückfahrt ist der Kofferraum voller Crack.
+0xA7C75331         = ~z~Shit. Ich muss den Highway nach San Fierro im Auge behalten.
+0xD0C063A7         = ~z~Vielleicht sehe ich was.
+0x4EA4F604         = ~z~Verhaltet euch ruhig. Ich komme wieder vorbei.

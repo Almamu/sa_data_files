@@ -1,0 +1,37 @@
+# german.gxt, table FARLIE5: 34 texts, in the file's order (TDAT)
+# each line: 0x<key hash> <key name, where known> = <text>; tools/gxt.py (sa_modern) compiles these back
+
+0x8CADCC9B         = ~z~So sehr es mich ehrt, mein Heim mit euch zu teilen,
+0xFBAAFC0D         = ~z~wir sollten diese Eidechsen an die heiße Sonne locken.
+0x62A3ADB7         = ~z~Man ist uns hierher gefolgt. Die Da Nang Boys beobachten diese Wohnung.
+0x15A49D21         = ~z~Sobald wir sie verlassen, werden sie versuchen, uns zu töten.
+0x8BC00882         = ~z~Hey, wo liegt das Problem? Ihr fahrt hier weg,
+0xFCC73814         = ~z~lotst sie an ein ruhiges Fleckchen und knallt ihnen ihre Flachärsche weg - Nichts für ungut.
+0x65CE69AE         = ~z~Ist schon in Ordnung.
+0x12C95938         = ~z~Hört mal, solange die denken, dass Mr. Farlie hier hinten drin sitzt,
+0x827644A9         = ~z~folgen die mir überall hin.
+0xF571743F         = ~z~Nach einer Weile kommt ihr sicher hier weg - ganz einfach.
+0x95B6FDDA         = ~z~Erstaunlich.
+0xE2B1CD4C         = ~z~Bei Erfolg winkt Ihnen eine Belohnung, Mr. Johnson.
+0x7BB89CF6         = ~z~Ohne Scheiß?
+0x0CBFAC60         = ~z~Wir finden Sie witzig.
+0x8B334BFC FAR5_AA = ~z~Das ist nur ein Köder, zurück nach Chinatown!
+0x123A1A46 FAR5_AB = ~z~Dieses Auto ist ein Köder!
+0x653D2AD0         = ~z~Das ist ein verdammter Köder!
+0xA01E183F FAR5_BA = ~z~Kommt schon, Jungs, schluckt mal schön den Köder...
+0x39174985 FAR5_BB = ~z~Sieht so aus, als würden sie gleich losschlagen!
+0xA35353CA DRV6_2  = ~s~Folge den ~r~Checkpoints~s~ durch die Landschaft.
+0xD454635C DRV6_3  = ~s~Schalte die Verfolger-Bikes aus.
+0x4386BAD4 DRV6_8  = ~s~Steig in den ~b~zur Ablenkung bestimmten Wagen~s~.
+0x34818A42         = ~s~Steig nicht aus dem Wagen, sonst fliegst du auf.
+0x783D93A0 DRV6_18 = Schaden
+0x0F3AA336 DRV6_19 = ~s~Fahr raus aufs ~y~Land~s~.
+0x3A5A0270         = ~s~Hol das ~b~Lockvogel-Fahrzeug~s~ ab.
+0x4A30F6FF DRV6_4  = ~s~Werden die Türen zu stark beschädigt, können die Biker in das Auto sehen.
+0x3D37C669         = Tür-Schaden :
+0xA43E97D3 DRV6_6  = ~s~Das Auto ist fast so stark beschädigt, dass man hineinsehen kann!
+0xD339A745 DRV6_7  = ~r~Sie haben dich entdeckt!
+0x01E12B04 DRV6_11 = ~r~Das Lockvogel-Auto wurde zerstört!
+0x068CEF1D DRV6_15 = ~s~Gönne den Bikern keinen zu langen Blick in das beschädigte Auto, sonst entdecken sie dich.
+0x9F85BEA7 DRV6_16 = ~s~Die Biker können in das Auto hineinsehen! Halt sie von den Türen fern.
+0xE8828E31 DRV6_17 = ~s~Steige nicht aus dem Lockvogel-Auto.

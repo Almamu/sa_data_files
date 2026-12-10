@@ -1,0 +1,15 @@
+# french.gxt, table COPCAR: 12 texts, in the file's order (TDAT)
+# each line: 0x<key hash> <key name, where known> = <text>; tools/gxt.py (sa_modern) compiles these back
+
+0x0C17826E C_BREIS = ~r~Suspects ~s~aperçus pour la dernière fois dans les environs de_: ~a~.
+0x61CA6685 C_BREIF = ~r~Suspect ~s~aperçu pour la dernière fois dans les environs de_: ~a~.
+0x27CC02EE KILLS   = VICTIMES
+0xCD1F8208 COPCART = ~s~T'as ~1~ secondes pour regagner un véhicule de police avant la fin de la mission.
+0x78B1FC45 COPCA_T = ~s~T'as ~1~ seconde pour regagner un véhicule de police avant la fin de la mission.
+0x04641C01 C_CANC  = ~r~Mission Autodéfense annulée_!
+0x05F7D469 C_TIME  = ~r~T'as fait ton temps comme justicier_!
+0xA5ABDC48 C_COMP1 = Mission Autodéfense niveau 12 terminée. Ta protection pare-balles max. passe à 150%.
+0x6C6DDF20 CLEVEL  = Mission Autodéfense niveau ~1~
+0xA4139808 C_PASS  = MENACE~n~ELIMINEE_:~n~~w~~1~$
+0xA92892FA COPTIME = TEMPS RESTANT
+0xE57567D0 COPLEVL = NIVEAU

@@ -1,0 +1,8 @@
+# german.gxt, table DSERT7: 5 texts, in the file's order (TDAT)
+# each line: 0x<key hash> <key name, where known> = <text>; tools/gxt.py (sa_modern) compiles these back
+
+0x160814A8         = ~z~Bist du bereit?
+0x610F243E         = ~z~Wozu?
+0xF8067584         = ~z~Schon okay. Das Ding hat alles, was du brauchst.
+0x8F014512         = ~z~Yo, Mann. Was muss ich jetzt machen?
+0x1165D0B1         = ~z~Sehr witzig, Carl. Los jetzt, weiter. Zieh das Ding hoch.
