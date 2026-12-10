@@ -1,4 +1,0 @@
-# german.gxt, texts to add to table MAIN once german's base sources (from the European release) are here; until
-# then tools/gxt.py builds no german.gxt. Same lines as a table's: 0x<key hash> <key name> = <text>
-
-0xC5AC3009 GOODBOY = Bonus für vorbildliche Bürger: 50 $!
