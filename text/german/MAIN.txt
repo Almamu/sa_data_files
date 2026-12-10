@@ -1,4 +1,4 @@
-# german.gxt, table MAIN: 5427 texts, in the file's order (TDAT)
+# german.gxt, table MAIN: 5428 texts, in the file's order (TDAT)
 # each line: 0x<key hash> <key name, where known> = <text>; tools/gxt.py (sa_modern) compiles these back
 
 0x99BDE44E WRN2_2P = 2 Spieler - ~h~SELECT~w~-Taste drücken, um den Blick auf einen individuellen Spieler zu zentrieren.
@@ -5428,3 +5428,4 @@
 0x9B46A696 FEC_PDW = Gehen
 0x19F2C53A FESZ_QQ = Wirklich ein neues Spiel beginnen?
 0x04F79F47 FES_DAT = DATUM
+0xC5AC3009 GOODBOY = Bonus für vorbildliche Bürger: $50!
