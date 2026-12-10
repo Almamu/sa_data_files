@@ -646,7 +646,7 @@ pickupsave		99999.0,	99999.0		0.99,		0.1,		50.0,		125.0,	1.0,	0,	0,	1, 	0,	0,	0.
 BBALL_ingame		10.0,		10.0		0.99,		0.1,		50.0,		0.0, 	0.1,	0,	2,	1, 	0,	0,	0.0, 0.0, 0.0,		none
 bball_col		10.0,		10.0		1.00,		0.3,		50.0,		0.0, 	0.1,	0,	2,	1, 	0,	0,	0.0, 0.0, 0.0,		none
 k_pooltablesm	 	99999.0,	99999.0		1.0,		0.2,		50.0,		0.0, 	0.1,	0,	0,	1, 	0,	0,	0.0, 0.0, 0.0,		none
-# DONT USE THESE NUMBERS FOR ANY OTHER OBJECTS - POOL BALLS ONLY!
+; DONT USE THESE NUMBERS FOR ANY OTHER OBJECTS - POOL BALLS ONLY!
 k_poolballstp03  	10.0,		0.003,		0.992,		0.75,		50.0,		0.0, 	1.0,	0,	9,	1, 	0,	0,	0.0, 0.0, 0.0,		none
 k_poolballstp06  	10.0,		0.003,		0.992,		0.75,		50.0,		0.0, 	1.0,	0,	9,	1, 	0,	0,	0.0, 0.0, 0.0,		none
 k_poolballstp05  	10.0,		0.003,		0.992,		0.75,		50.0,		0.0, 	1.0,	0,	9,	1, 	0,	0,	0.0, 0.0, 0.0,		none
