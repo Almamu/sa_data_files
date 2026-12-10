@@ -1,0 +1,20 @@
+# american.gxt, table FIRETRK: 17 texts, in the file's order (TDAT)
+# each line: 0x<key hash> <key name, where known> = <text>; tools/gxt.py (sa_modern) compiles these back
+
+0xA0195DC0 SIREN_1 = To turn on this vehicle's sirens tap ~k~~VEHICLE_HORN~.
+0x39100C7A         = To turn on this vehicle's sirens tap ~k~~VEHICLE_HORN~.
+0x62A1D8BE         = Use ~k~~PED_FIREWEAPON~ to fire the water cannon and the camera movement controls to aim the water cannon.
+0x12CB2C31 SPRAY_1 = Use ~k~~PED_FIREWEAPON~ or ~k~~VEHICLE_FIREWEAPON_ALT~ to fire the water cannon and the camera movement controls to aim the water cannon.
+0x16421C27 FLEV    = LEVEL
+0x57890D20 FIRTIME = TIME LEFT
+0xD0DC9F01 F_FAIL3 = ~r~There has been a fatality.
+0x4EB80AA2 F_FAIL4 = ~r~A vehicle has been destroyed.
+0x0D99B437 F_PASS1 = Fire extinguished!
+0xA7DBAF97 F_FAIL2 = ~r~You're too late!
+0x54A98DB2 F_CANC  = ~r~Fire Fighter mission cancelled!
+0xFD503423 F_EXTIN = Fires
+0x169FBAC2 F_START = ~s~~b~Burning vehicle~s~ reported in the ~a~ area. Go and extinguish the fire.
+0x815442A5 FIREPRO = ~s~Fire Truck Mission level 12 complete. You are now completely fireproof!
+0x3ED2FE2D F_FAIL1 = ~s~Fire Fighter~n~mission ended.
+0x2B472F15 F_STAR1 = ~s~~b~Burning vehicles~s~ reported in the ~a~ area. Go and extinguish the fire.
+0xF793F3EF F_COMP1 = Fire Fighter missions complete: $~1~

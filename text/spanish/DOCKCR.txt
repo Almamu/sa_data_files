@@ -1,0 +1,7 @@
+# spanish.gxt, table DOCKCR: 4 texts, in the file's order (TDAT)
+# each line: 0x<key hash> <key name, where known> = <text>; tools/gxt.py (sa_modern) compiles these back
+
+0x1C395BB5         = ~s~Impide que las embarcaciones lleven drogas al muelle.
+0x85300A0F         = ~s~Usa la grúa para echarles mierda.
+0xF2373A99         = Barcos detenidos: ~1~
+0x6C53AF3A         = Ganancias ~1~ $

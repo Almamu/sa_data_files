@@ -1,0 +1,28 @@
+# american.gxt, table KICKSTT: 25 texts, in the file's order (TDAT)
+# each line: 0x<key hash> <key name, where known> = <text>; tools/gxt.py (sa_modern) compiles these back
+
+0xD8EAF990 KICK_10 = ~s~Use the Sanchez to collect Coronas. The ~g~Green Corona~s~ is worth 1 point. The ~y~Amber Corona~s~ is worth 2 points. The ~r~Red Corona~s~ is worth 3 points.
+0xAFEDC906 KICK_11 = ~s~To leave the stadium stand in the ~r~red highlighted~s~ area on foot.
+0x36E498BC KICK_12 = ~r~You bottled it!
+0x41E3A82A KICK_13 = ~r~You have taken too long!
+0xDF873D89 KICK_14 = ~s~You have collected a ~g~Green Corona~s~ +1
+0xA8800D1F KICK_15 = ~s~You have collected an ~y~Amber Corona~s~ +2
+0x31895CA5 KICK_16 = ~s~You have collected a ~r~Red Corona~s~ +3
+0x468E6C33 KICK_17 = 3
+0xD63171A2 KICK_18 = 2
+0xA1364134 KICK_19 = 1
+0xF3C7AA53 KICK_20 = GO!
+0x84C09AC5 KICK_21 = The Highest Score ~1~
+0x1DC9CB7F KICK_22 = New Highest Score ~1~
+0x6ACEFBE9 KICK_23 = ~s~You broke the record!
+0xF4AA6E4A KICK_24 = ~r~You failed to break the record!
+0x83AD5EDC         = Your score ~1~
+0x1AA40F66 KICK_26 = ~s~Collect as many points as possible.
+0x6DA33FF0 KICK_27 = ~s~You have ~1~ seconds to return to your ~b~bike ~s~before you are disqualified.
+0xFD1C2261 KICK_28 = ~s~You have ~1~ second to return to your ~b~bike ~s~before you are disqualified.
+0x8FD338BF KICK1_2 = ~r~You did not get back to the bike quickly enough!
+0xFFB9CC30 KICK1_7 = ~r~You have wrecked the bike!
+0x6F06D1A1 KICK1_8 = ~s~Get on the ~b~bike~s~!
+0x2B02FCD2 KICK1_T = TIME
+0x16DA6905         = ~s~Complete the course as quickly as possible.
+0x88BEFCA6         = ~s~Well done!

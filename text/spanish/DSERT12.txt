@@ -1,0 +1,27 @@
+# spanish.gxt, table DSERT12: 24 texts, in the file's order (TDAT)
+# each line: 0x<key hash> <key name, where known> = <text>; tools/gxt.py (sa_modern) compiles these back
+
+0x95923CA5         = ~z~Sí.
+0xE2950C33         = ~z~CJ. ^Esta vez me he pasado husmeando!
+0x7B9C5D89         = ~z~^Ya te lo advertí, "Truthman"!
+0x0C9B6D1F         = ~z~^Tienes que dejar la coca!
+0x92FFF8BC         = ~z~No. ^No me refería a eso!
+0xE5F8C82A         = ~z~^El gobierno en la sombra quiere quitarme de en medio!
+0x7CF19990         = ~z~Vale, habla.
+0x0BF6A906         = ~z~Estoy en Bayside.
+0x9B49B497         = ~z~Hay tipos trajeados de negro por toda la ciudad.
+0xEC4E8401         = ~z~^Necesito tu ayuda, CJ!
+0x8C890DE4         = ~z~Me he tomado unos hongos, pero no me han tranquilizado en absoluto.
+0xFB8E3D72         = ~z~^CJ! ^Vienen a por mí!
+0x62876CC8         = ~z~Vale, cálmate, voy de camino.
+0x15805C5E         = ~z~Carl.
+0x8BE4C9FD         = ~z~Tío, tenemos que rescatar a Truth. ^Vuelve adentro!
+0xFCE3F96B         = ~z~Ha habido un cambio de planes.
+0x65EAA8D1         = ~z~^Vuelve adentro!
+0xF174B0B4         = ^Los agentes federales están persiguiendo a Truth por deambular por el Área 69!
+0x687DE10E         = Escolta a Truth y elimina a los que intenten matarlo.
+0x1F7AD198         = Helicóptero
+0x811E443B         = Truth
+0xF61974AD         = Escolta el coche de Truth hasta que esté a salvo.
+0x6F102517         = ^Truth ha muerto!
+0x18171581         = El coche de Truth ha sido destruido, ¿ahora cómo va a escapar?

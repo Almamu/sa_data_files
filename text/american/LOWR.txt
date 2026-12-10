@@ -1,0 +1,26 @@
+# american.gxt, table LOWR: 23 texts, in the file's order (TDAT)
+# each line: 0x<key hash> <key name, where known> = <text>; tools/gxt.py (sa_modern) compiles these back
+
+0x91E8C57A LOW_37  = ~k~~PED_JUMPING~ Increase Wager~N~~k~~PED_FIREWEAPON~ Decrease Wager~N~~k~~PED_SPRINT~ Proceed~N~~k~~VEHICLE_ENTER_EXIT~ Exit
+0x4DD0C6D4         = Use the Special Ctrls to activate the car hydraulics.
+0xFFF4C4AD LOW_26  = Push the suspension controls in the direction shown.
+0x88F3F43B         = Try to move the suspension in time with the music.
+0x0157D8EB LOW_38  = ~s~You need $~1~ to compete.
+0xCDC2A62F LOW_06  = You again!
+0xBAC596B9 LOW_07  = Choose your wager
+0x2A7A8B28         = I'm not losing this time
+0x11FAA581         = Nice wheels! Can I join you for this?
+0x66FD9517         = You need to move the hydraulics in time to the music
+0x184CE9AA         = Take my money then bitch.
+0x6F4BD93C         = If you want to go at it again there's a contact a the taco stand, he'll tell you where and when.
+0x0F8C50D9         = Your bouncing was pure pish.
+0x788B604F         = Come back when you're ready to lose some more cash.
+0xBDA852A0         = ~s~Get to the ~y~lowrider meeting~s~.
+0x23CCC703 LOW_04  = ~r~The meeting is dispersing because you attacked a group member.
+0x54CBF795         = ~s~You need a car with hydraulic suspension to compete.
+0x8F9E3022         = ~s~Get back in the ~b~lowrider~s~.
+0xE18231F5 LOW_32  = ~r~The meeting is dispersing because you messed with one of their cars.
+0x96850163 LOW_33  = ~r~You lost the lowrider challenge.
+0x08E194C0 LOW_34  = ~r~Your lowrider is history.
+0x7FE6A456 LOW_35  = ~r~The lowrider meeting has dispersed.
+0xE6EFF5EC LOW_36  = ~s~You need a lowrider with hydraulics.

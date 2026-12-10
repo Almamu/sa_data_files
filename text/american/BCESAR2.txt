@@ -1,0 +1,28 @@
+# american.gxt, table BCESAR2: 25 texts, in the file's order (TDAT)
+# each line: 0x<key hash> <key name, where known> = <text>; tools/gxt.py (sa_modern) compiles these back
+
+0x7BFF509F         = ~z~Hey Carl.
+0x0CF86009         = ~z~How you doin' sis?
+0x95F131B3         = ~z~Better. Thank you. You came through for me.
+0xE2F60125         = ~z~This ain't over, man. I did this to take care of my woman.
+0x7C929486         = ~z~But now I'm gonna head straight back home,
+0x0B95A410         = ~z~and I'm gonna cap me some fucking dope dealers!
+0x929CF5AA         = ~z~Hey look, you go into the barrio with that big willy bullshit,
+0xE59BC53C         = ~z~and you gonna get shredded.
+0x7524D8AD         = ~z~And I ain't losing you over no macho bullshit!
+0x0223E83B         = ~z~Hey, relax, man.
+0x62E461DE         = ~z~It's gonna get handled when it's time.
+0x15E35148         = ~z~We already know who the fucking bad guys are, man,
+0x8CEA00F2         = ~z~your stinking Grove Street brother Smoke,
+0xFBED3064         = ~z~and those chota pigs Tenpenny and Pulaski!
+0x6589A5C7         = ~z~Smoke, he's a pusher, man!
+0x128E9551         = ~z~No, no, not Smoke, he might mess with C.R.A.S.H,
+0x8B87C4EB         = ~z~but he don't mess with no yay.
+0xFC80F47D         = ~z~Come on, CJ! How you think he got that new house, huh?
+0x6C3FE9EC         = ~z~Just let that Grove-for-life bullshit go and take a look around you.
+0x1B38D97A         = ~z~Word on the street is twice a week,
+0x49C9321D         = ~z~Smoke sends a car out to San Fierro,
+0x3ECE028B         = ~z~and the trunk comes back full of white.
+0xA7C75331         = ~z~Shit. I gotta keep my eye on the highway to San Fierro.
+0xD0C063A7         = ~z~Maybe I'll see something.
+0x4EA4F604         = ~z~Just... Just lay low and I'll be back.

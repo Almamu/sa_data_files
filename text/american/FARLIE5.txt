@@ -1,0 +1,37 @@
+# american.gxt, table FARLIE5: 34 texts, in the file's order (TDAT)
+# each line: 0x<key hash> <key name, where known> = <text>; tools/gxt.py (sa_modern) compiles these back
+
+0x8CADCC9B         = ~z~As honored as I am to share my home with you,
+0xFBAAFC0D         = ~z~we should lure these lizards out into the baking sun!
+0x62A3ADB7         = ~z~We were followed here. The Da Nang Boys are watching this apartment.
+0x15A49D21         = ~z~As soon we leave, they will attempt an assassination.
+0x8BC00882         = ~z~Hey, what's the big deal? Why don't you cruise on out of here,
+0xFCC73814         = ~z~lead them to a place quiet and cap their flat asses - no offense.
+0x65CE69AE         = ~z~None taken.
+0x12C95938         = ~z~Look, as long as they think Mr. Farlie here is in the back,
+0x827644A9         = ~z~they'll follow me wherever.
+0xF571743F         = ~z~After a while, you can come out safely - simple.
+0x95B6FDDA         = ~z~Heh-heh. Amazing.
+0xE2B1CD4C         = ~z~Your success will be rewarded, Mr. Johnson.
+0x7BB89CF6         = ~z~No shit.
+0x8B334BFC FAR5_AA = ~z~It's decoy, back to Chinatown!
+0x123A1A46 FAR5_AB = ~z~This car is a decoy!
+0x653D2AD0         = ~z~It's a fucking decoy!
+0xA01E183F FAR5_BA = ~z~Come on boys, take the bait...
+0x39174985 FAR5_BB = ~z~Ah, look like these punks about to make they move.
+0x0CBFAC60         = ~z~We find you funny.
+0xA35353CA DRV6_2  = ~s~Follow the ~r~checkpoints~s~ through the countryside.
+0xD454635C DRV6_3  = ~s~Take out the chasing bikes.
+0x4386BAD4 DRV6_8  = ~s~Get into the ~b~decoy car.
+0x34818A42         = ~s~Don't leave the car, you'll blow your cover.
+0x783D93A0 DRV6_18 = Damage
+0x0F3AA336 DRV6_19 = ~s~Drive out to the ~y~countryside.
+0x3A5A0270         = ~s~Go and pick up the ~b~decoy car.
+0x4A30F6FF DRV6_4  = ~s~If the doors get too damaged, the bikers will be able to see into the car.
+0x3D37C669         = Door damage :
+0xA43E97D3 DRV6_6  = ~s~The car is almost damaged enough to see into!
+0xD339A745 DRV6_7  = ~r~You blew your cover!
+0x01E12B04 DRV6_11 = ~r~The decoy car was destroyed!
+0x068CEF1D DRV6_15 = ~s~Don't let the bikers see into the damaged car for too long or your cover will be blown.
+0x9F85BEA7 DRV6_16 = ~s~The bikers can see into the car! Keep them away from the doors.
+0xE8828E31 DRV6_17 = ~s~Do not leave the decoy car.

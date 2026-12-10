@@ -1,0 +1,37 @@
+# spanish.gxt, table FARLIE5: 34 texts, in the file's order (TDAT)
+# each line: 0x<key hash> <key name, where known> = <text>; tools/gxt.py (sa_modern) compiles these back
+
+0x8CADCC9B         = ~z~Me siento honrado de compartir mi casa contigo, pero
+0xFBAAFC0D         = ~z~^hemos de engañar a esas lagartijas para que salgan a achicharrarse!
+0x62A3ADB7         = ~z~Nos han seguido hasta aquí. Los Da Nang Boys vigilan este apartamento.
+0x15A49D21         = ~z~Tan pronto como salgamos, intentarán un asesinato.
+0x8BC00882         = ~z~Bueno, ¿y cuál es el problema? No hay más que salir,
+0xFCC73814         = ~z~llevarlos a algún lugar tranquilo y petarles sus culos amarillos. Con perdón.
+0x65CE69AE         = ~z~Nada que perdonar.
+0x12C95938         = ~z~Mirad, mientras crean que el Sr. Farlie va detrás,
+0x827644A9         = ~z~me seguirán adonde vaya.
+0xF571743F         = ~z~Pasado un rato, podéis salir tranquilamente. Sencillo.
+0x95B6FDDA         = ~z~Asombroso.
+0xE2B1CD4C         = ~z~Su éxito será recompensado, Sr. Johnson.
+0x7BB89CF6         = ~z~No jodas.
+0x8B334BFC FAR5_AA = ~z~^Es un señuelo, volved a Chinatown!
+0x123A1A46 FAR5_AB = ~z~^Este coche es un señuelo!
+0x653D2AD0         = ~z~^Es un jodido señuelo!
+0xA01E183F FAR5_BA = ~z~Vamos chicos, morded el anzuelo...
+0x39174985 FAR5_BB = ~z~^Parece que están a punto de hacer su movimiento!
+0x0CBFAC60         = ~z~Te encontramos gracioso.
+0xA35353CA DRV6_2  = ~s~Sigue los ~r~puntos de control~s~ por el campo.
+0xD454635C DRV6_3  = ~s~Elimina las motos que te persiguen.
+0x4386BAD4 DRV6_8  = ~s~Sube al ~b~coche señuelo~s~.
+0x34818A42         = ~s~No dejes el coche, o se descubrirá el engaño.
+0x783D93A0 DRV6_18 = Daño
+0x0F3AA336 DRV6_19 = ~s~Conduce hasta el ~y~campo~s~.
+0x3A5A0270         = ~s~Ve a recoger el ~b~coche señuelo.
+0x4A30F6FF DRV6_4  = ~s~Si las puertas se dañan demasiado, los motoristas podrán ver el interior del coche.
+0x3D37C669         = Puertas
+0xA43E97D3 DRV6_6  = ~s~^El coche está tan dañado que casi se ve su interior!
+0xD339A745 DRV6_7  = ~r~^Te has cargado tu tapadera!
+0x01E12B04 DRV6_11 = ~r~^Tu coche señuelo ha sido destruido!
+0x068CEF1D DRV6_15 = ~s~No dejes que los motoristas vean durante demasiado tiempo el interior del coche dañado, o se descubrirá tu tapadera.
+0x9F85BEA7 DRV6_16 = ~s~^Los motoristas pueden ver el interior del coche! Mantenlos alejados de las puertas.
+0xE8828E31 DRV6_17 = ~s~No abandones el coche señuelo.

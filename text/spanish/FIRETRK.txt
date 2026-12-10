@@ -1,0 +1,20 @@
+# spanish.gxt, table FIRETRK: 17 texts, in the file's order (TDAT)
+# each line: 0x<key hash> <key name, where known> = <text>; tools/gxt.py (sa_modern) compiles these back
+
+0xA0195DC0 SIREN_1 = Pulsa brevemente ~k~~VEHICLE_HORN~ para encender la sirena de este vehículo.
+0x39100C7A         = Pulsa brevemente ~k~~VEHICLE_HORN~ para encender la sirena de este vehículo.
+0x62A1D8BE         = Usa ~k~~PED_FIREWEAPON~ para disparar el agua a presión y los controles de movimiento de cámara para apuntar.
+0x12CB2C31 SPRAY_1 = Usa ~k~~PED_FIREWEAPON~ o ~k~~VEHICLE_FIREWEAPON_ALT~ para disparar el agua a presión y los controles de movimiento de cámara para apuntar.
+0x16421C27 FLEV    = NIVEL
+0x57890D20 FIRTIME = TIEMPO
+0xD0DC9F01 F_FAIL3 = ~r~Alguien ha muerto.
+0x4EB80AA2 F_FAIL4 = ~r~Un vehículo ha sido destruido.
+0x0D99B437 F_PASS1 = ^Fuego apagado!
+0xA7DBAF97 F_FAIL2 = ~r~^Demasiado tarde!
+0x54A98DB2 F_CANC  = ~r~^Misión de bombero cancelada!
+0xFD503423 F_EXTIN = Fuegos
+0x169FBAC2 F_START = ~s~Se ha informado de un ~b~vehículo en llamas~s~ en la zona de ~a~. Ve a apagar el fuego.
+0x815442A5 FIREPRO = ~s~Nivel 12 de misión de coche de bomberos completado. ^Ahora eres completamente ignífugo!
+0x3ED2FE2D F_FAIL1 = ~s~La misión de bombero~n~ha terminado.
+0x2B472F15 F_STAR1 = ~s~Se ha informado de vehículos en llamas en la ~a~ zona. Ve a apagar el fuego.
+0xF793F3EF F_COMP1 = Misiones de bombero completadas: ~1~ $

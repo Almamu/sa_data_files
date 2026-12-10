@@ -1,0 +1,36 @@
+# spanish.gxt, table BURGLAR: 33 texts, in the file's order (TDAT)
+# each line: 0x<key hash> <key name, where known> = <text>; tools/gxt.py (sa_modern) compiles these back
+
+0xBA2FDC8B BURG23  = Pulsa ~k~~VEHICLE_ENTER_EXIT~ para recoger un objeto.
+0x244B4928 BURG24  = Pulsa ~k~~VEHICLE_ENTER_EXIT~ para poner el objeto en el camión.
+0x16892BF2 BURG4   = ~s~Ve a descargar la mercancía al ~y~garaje~s~, o encuentra una casa en la que colarte.
+0x66E3DF7D BURG1   = ~s~Sube al ~b~camión~s~ y luego ve a descargar las mercancías al garaje.
+0xFFEA8EC7 BURG2   = ~s~^Es de día! ^Ya no son horas de ir allanando casas! ^Ve a descargar lo que has robado dentro del tiempo límite!
+0x88EDBE51 BURG3   = TIEMPO
+0xA9442919 BURG62  = ~r~Ya no tienes la máscara de ski.
+0x304D78A3 BURG61  = POLIS
+0x23268D31         = Te daré ~1~ $ por esto.
+0x5421BDA7         = Te daré ~1~ $ por todo.
+0x6C671BF6 BURG50  = ~s~Tienes que librarte de la presión policial antes de poder soltar la mercancía.
+0x1B602B60 BURG51  = DINERO
+0x82697ADA BURG52  = AMANECER
+0xF56E4A4C BURG53  = ~r~Se te ha acabado el tiempo, vuelve otra noche y acaba el trabajo.
+0x6B0ADFEF BURG54  = Misiones de ladrón de casas completadas: ~1~ $
+0x1C0DEF79 BURG55  = ~s~^Te han detectado!
+0xCA9DDA3E B_FAIL1 = La misión de ladrón de casas ha terminado.
+0x8504BEC3         = ~s~La ~y~salida~s~ se muestra en el radar.
+0xF2038E55 BURG57  = ~s~Lleva el objeto de vuelta al camión.
+0x62BC93C4 BURG58  = ~s~^Tienes ~1~ segundos para salir de la casa!
+0x15BBA352 BURG59  = ~s~^Tienes ~1~ segundo para salir de la casa!
+0x474A4835 BURG60  = ~s~^Viene la poli!
+0xD35E1945 BURG36  = ~s~Esta carga: ~1~ objetos = ~1~ $
+0xA45929D3 BURG37  = TOTAL: ~1~ objetos valorados en ~1~ $
+0x43E104D4 BURG39  = ~s~Esta carga: ~1~ objeto = ~1~ $
+0x534C79BE BURG25  = Ruido
+0xCA452804 BURG26  = ~s~Ve a descargar las mercancías en el ~y~garaje~s~.
+0xBD421892 BURG27  = ~s~Pon las mercancías en el ~b~camión~s~.
+0x5AFA3595 BURG29  = ~s~Ve a buscar una casa en la que robar.
+0x3A3DBC70 BURG30  = ~s~Encuentra algo que valga la pena robar.
+0x4D3A8CE6 BURG31  = ~s~Ve a buscar una casa en la que robar, o sube al ~b~camión~s~ y ve a descargar lo que ya tengas.
+0x757C2AB7 BURG40  = ~s~Aparca el camión en el ~y~garaje~s~.
+0x027B1A21 BURG41  = ~r~^Misión de robo de casas cancelada!
