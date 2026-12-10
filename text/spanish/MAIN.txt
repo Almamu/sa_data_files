@@ -1,4 +1,4 @@
-# spanish.gxt, table MAIN: 5431 texts, in the file's order (TDAT)
+# spanish.gxt, table MAIN: 5432 texts, in the file's order (TDAT)
 # each line: 0x<key hash> <key name, where known> = <text>; tools/gxt.py (sa_modern) compiles these back
 
 0x99BDE44E WRN2_2P = 2 jugadores: pulsa el botón ~h~SELECT~w~ para alternar la atención entre un jugador individual o el otro.
@@ -5432,3 +5432,4 @@
 0xB2819FCB FEH_JMP = PULSA BIR / INTRO - ENTRAR EN EL MENÚ
 0xCEF6AF9A FEH_BPO = PULSA BIR / INTRO - ATRÁS
 0x0EE51529 FEH_SNC = PULSA BIR / INTRO - ESCANEAR CANCIONES DEL USUARIO
+0xC5AC3009 GOODBOY = ^Bonificación de buen ciudadano: 50 $!

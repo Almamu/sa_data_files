@@ -1,4 +1,4 @@
-# american.gxt, table MAIN: 5428 texts, in the file's order (TDAT)
+# american.gxt, table MAIN: 5429 texts, in the file's order (TDAT)
 # each line: 0x<key hash> <key name, where known> = <text>; tools/gxt.py (sa_modern) compiles these back
 
 0x99BDE44E WRN2_2P = 2 player - Press the ~h~SELECT button~w~ to toggle focus on an individual player.
@@ -5429,3 +5429,4 @@
 0x9B46A696 FEC_PDW = Walk
 0x19F2C53A FESZ_QQ = Are you sure you want to start a new game?
 0x04F79F47 FES_DAT = DATE
+0xC5AC3009 GOODBOY = $50 Good Citizen Bonus!
