@@ -5433,3 +5433,4 @@
 0x19F2C53A FESZ_QQ = Veux-tu vraiment commencer une nouvelle partie ?
 0x04F79F47 FES_DAT = DATE
 0xC5AC3009 GOODBOY = Prime de bon citoyen_: 50$_!
+0xCFD0AFA5 FED_VSY = SYNCHRO VERTICALE

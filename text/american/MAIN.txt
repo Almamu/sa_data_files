@@ -5430,3 +5430,4 @@
 0x19F2C53A FESZ_QQ = Are you sure you want to start a new game?
 0x04F79F47 FES_DAT = DATE
 0xC5AC3009 GOODBOY = $50 Good Citizen Bonus!
+0xCFD0AFA5 FED_VSY = VERTICAL SYNC

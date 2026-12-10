@@ -5429,3 +5429,4 @@
 0x19F2C53A FESZ_QQ = Wirklich ein neues Spiel beginnen?
 0x04F79F47 FES_DAT = DATUM
 0xC5AC3009 GOODBOY = Bonus für vorbildliche Bürger: $50!
+0xCFD0AFA5 FED_VSY = VERTIKALE SYNCHRONISATION
