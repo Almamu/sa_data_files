@@ -1,0 +1,27 @@
+# italian.gxt, table DSERT12: 24 texts, in the file's order (TDAT)
+# each line: 0x<key hash> <key name, where known> = <text>; tools/gxt.py (sa_modern) compiles these back
+
+0x95923CA5         = ~z~Ehi.
+0xE2950C33         = ~z~CJ. Stavolta ci sono andato pesante!
+0x7B9C5D89         = ~z~Ti avevo detto di evitare quella roba, Truth!
+0x0C9B6D1F         = ~z~Lascia perdere la coca, amico!
+0x92FFF8BC         = ~z~No, non intendevo quello!
+0xE5F8C82A         = ~z~Il governo ombra mi vuole togliere di mezzo!
+0x7CF19990         = ~z~Spiegati meglio.
+0x0BF6A906         = ~z~Sono a Bayside.
+0x9B49B497         = ~z~La città pullula di uomini vestiti di nero.
+0xEC4E8401         = ~z~Mi serve il tuo aiuto, CJ!
+0x8C890DE4         = ~z~Mi sono calato un po' di roba, ma non mi ha rilassato per niente.
+0xFB8E3D72         = ~z~CJ! Mi stanno cercando!
+0x62876CC8         = ~z~Ehi, calmati, sto arrivando.
+0x15805C5E         = ~z~Carl.
+0x8BE4C9FD         = ~z~Dobbiamo salvare Truth. Torna dentro!
+0xFCE3F96B         = ~z~C'è un cambiamento di piani.
+0x65EAA8D1         = ~z~Torna dentro!
+0xF174B0B4         = Gli agenti federali stanno inseguendo Truth per vagabondaggio nei pressi dell'Area 51!
+0x687DE10E         = Scorta Truth, eliminando chiunque tenti di ucciderlo.
+0x1F7AD198         = Integrità dell'elicottero
+0x811E443B         = Salute di Truth
+0xF61974AD         = Scorta l'auto di Truth alla salvezza
+0x6F102517         = Truth è morto!
+0x18171581         = L'auto di Truth è stata distrutta! Ora come farà a fuggire?

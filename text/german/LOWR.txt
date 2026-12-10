@@ -1,0 +1,26 @@
+# german.gxt, table LOWR: 23 texts, in the file's order (TDAT)
+# each line: 0x<key hash> <key name, where known> = <text>; tools/gxt.py (sa_modern) compiles these back
+
+0x91E8C57A LOW_37  = ~k~~PED_JUMPING~ Einsatz erhöhen~N~~k~~PED_FIREWEAPON~ Einsatz verringern~N~~k~~PED_SPRINT~ Weiter~N~~k~~VEHICLE_ENTER_EXIT~ Ende
+0x4DD0C6D4         = Mit der Spezialkontrolle aktivierst du die Hydraulik des Autos.
+0xFFF4C4AD LOW_26  = Drücke die Spezialkontrolle in die angezeigte Richtung.
+0x88F3F43B         = Versuch die Stoßdämpfer im Rhythmus der Musik zu bewegen.
+0x0157D8EB LOW_38  = ~s~Du brauchst $~1~, um teilzunehmen.
+0xCDC2A62F LOW_06  = Du schon wieder!
+0xBAC596B9 LOW_07  = Einsatz auswählen
+0x2A7A8B28         = Diesmal verliere ich nicht.
+0x11FAA581         = Coole Karre! Kann ich mitmischen?
+0x66FD9517         = Du musst die Stoßdämpfer im Rhythmus der Musik bewegen.
+0x184CE9AA         = Dann nimm halt mein Geld, du Miststück!
+0x6F4BD93C         = Wenn du es noch mal probieren willst, findest du einen Kontaktmann am Taco-Stand. Er sagt dir, wo und wann.
+0x0F8C50D9         = Das war Hühnerkacke, wie du gesprungen bist.
+0x788B604F         = Komm wieder, wenn du Lust hast, noch mehr Geld zu verlieren.
+0xBDA852A0         = ~s~Begib dich zu dem ~y~Lowrider-Treffen~s~.
+0x23CCC703 LOW_04  = ~r~Das Treffen löst sich auf, weil du ein Gruppenmitglied angegriffen hast.
+0x54CBF795         = ~s~Du brauchst ein Auto mit hydraulischen Stoßdämpfern, um mitzumischen.
+0x8F9E3022         = ~s~Steig wieder in den ~b~Lowrider~s~.
+0xE18231F5 LOW_32  = ~r~Das Treffen löst sich auf, weil du dir an einem ihrer Autos zu schaffen gemacht hast.
+0x96850163 LOW_33  = ~r~Du hast den Lowrider-Wettbewerb verloren.
+0x08E194C0 LOW_34  = ~r~Dein Lowrider ist hin.
+0x7FE6A456 LOW_35  = ~r~Das Lowrider-Treffen hat sich aufgelöst.
+0xE6EFF5EC LOW_36  = ~s~Du brauchst einen Lowrider mit hydraulischen Stoßdämpfern.

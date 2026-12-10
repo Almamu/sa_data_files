@@ -1,0 +1,34 @@
+# french.gxt, table DSERT4: 31 texts, in the file's order (TDAT)
+# each line: 0x<key hash> <key name, where known> = <text>; tools/gxt.py (sa_modern) compiles these back
+
+0x04BDBB46         = ~z~C'est pas croyable_!
+0x73BA8BD0         = ~z~Quoi, Toreno_?
+0xEAB3DA6A         = ~z~Cette histoire. C'est qu'un gros pipeau_!
+0x9DB4EAFC         = ~z~Paraît que Hitler s'est suicidé et qu'on a atomisé le Japon_!
+0x03D07F5F         = ~z~Dire qu'y a des mecs qui gobent ces conneries_! Putain_!
+0x74D74FC9         = ~z~Enfin, j'imagine que ça leur permet de mieux roupiller la nuit...
+0xEDDE1E73         = ~z~Tu voulais quoi_?
+0x9AD92EE5         = ~z~Tu vas faire libérer mon frère_?
+0x0A663374         = ~z~Non. Pas maintenant.
+0x7D6103E2         = ~z~Nouvelles de dernière minute, Sherlock - J'ai dit ça pour t'inciter à faire un truc pour moi.
+0x1DA68A07         = ~z~Mais surprise, on va s'occuper de lui.
+0x6AA1BA91         = ~z~Parce que j'ai besoin de lui vivant autant que toi.
+0xF3A8EB2B         = ~z~Oh Merci.
+0x84AFDBBD         = ~z~Après ce que t'as fait pour moi, c'est comme si t'étais un pro maintenant.
+0x1ACB4E1E         = ~z~j'ai des agents doubles au Panama qui veulent proposer une prime pour ta tête.
+0x6DCC7E88         = ~z~Y a un espion russe, un p'tit-gros, style Boris, qui demande l'autorisation de t'interroger,
+0xF4C52F32         = ~z~à la russe, avec des étriers sur les couilles. Ca fait du bien, t'aimerais ça.
+0x83C21FA4         = ~z~C'est pas cool, mec, pourquoi tu me fous pas la paix_?
+0x137D0235         = ~z~- Tu portes la poisse_!~n~- T'en fais pas pour ça.
+0x647A32A3         = ~z~T'en fais pas pour ça.
+0x368BD9C4         = ~z~Les Russes ont des trucs plus importants à faire que de s'occuper de tes couilles, crois-moi.
+0x418CE952         = ~z~C'est le gros bordel dans leur pays.
+0xD885B8E8         = ~z~On a tout essayé pour garder ça sous couvert, mais ce con de Gorbatchev a tout balancé.
+0xAF82887E         = ~z~Mais bon, y z'ont encore leur mec à la Maison Blanche...
+0x31E61DDD         = ~z~Alors_? Qu'est-ce que tu veux que je fasse_?
+0x46E12D4B         = ~z~... J'ai besoin que t'achètes une propriété.
+0xDFE87CF1         = ~z~Ici. Ca devrait pas coûter trop cher. Propose-leur un dollar.
+0xA8EF4C67         = ~z~Et s'ils te font chier, tu les butes.
+0x385051F6         = ~z~Va falloir que tu commences à faire un vrai boulot pour moi bientôt.
+0x4F576160         = ~z~J'en ai assez de ces jeux de gonzesses.
+0x2F90E885         = ~z~Mec, tu déconnes complètement.

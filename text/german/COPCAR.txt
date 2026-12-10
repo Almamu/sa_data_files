@@ -1,0 +1,15 @@
+# german.gxt, table COPCAR: 12 texts, in the file's order (TDAT)
+# each line: 0x<key hash> <key name, where known> = <text>; tools/gxt.py (sa_modern) compiles these back
+
+0x0C17826E C_BREIS = ~r~Verdächtige ~s~wurden zuletzt in der Gegend von ~a~ gesichtet.
+0x61CA6685 C_BREIF = ~r~Verdächtiger~s~ wurde zuletzt in der Gegend von ~a~ gesehen.
+0x27CC02EE KILLS   = HITS
+0xCD1F8208 COPCART = ~s~Du hast ~1~ Sekunden, um zu einem Polizeifahrzeug zurückzukehren, bevor die Mission endet.
+0x78B1FC45 COPCA_T = ~s~Du hast ~1~ Sekunde, um zu einem Polizeifahrzeug zurückzukehren, bevor die Mission endet.
+0x04641C01 C_CANC  = ~r~Bürgerwehr-Mission abgebrochen!
+0x05F7D469 C_TIME  = ~r~Deine Zeit als Gesetzeshüter ist vorbei!
+0xA5ABDC48 C_COMP1 = Bürgerwehr-Mission Level 12 beendet: Deine max. Panzerung erhöht sich auf 150%
+0x6C6DDF20 CLEVEL  = Bürgerwehr-Mission Level ~1~
+0xA4139808 C_PASS  = BEDROHUNG~n~AUSGERÄUMT:~n~~w~$~1~
+0xA92892FA COPTIME = ZEIT
+0xE57567D0 COPLEVL = LEVEL

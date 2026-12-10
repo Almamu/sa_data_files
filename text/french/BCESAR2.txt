@@ -1,0 +1,28 @@
+# french.gxt, table BCESAR2: 25 texts, in the file's order (TDAT)
+# each line: 0x<key hash> <key name, where known> = <text>; tools/gxt.py (sa_modern) compiles these back
+
+0x7BFF509F         = ~z~Salut, Carl.
+0x0CF86009         = ~z~Ca roule, soeurette_?
+0x95F131B3         = ~z~Mieux, merci. T'as vraiment assuré.
+0xE2F60125         = ~z~C'est pas fini, mec_! J'ai fait ça pour ma gonzesse,
+0x7C929486         = ~z~mais maintenant, je retourne direct là-bas
+0x0B95A410         = ~z~et je vais me faire ces enculés de dealers de dope_!
+0x929CF5AA         = ~z~Yo, si tu retournes dans le barrio avec cette idée à la con,
+0xE59BC53C         = ~z~tu vas te faire exploser la gueule_!
+0x7524D8AD         = ~z~Et moi, je veux pas te perdre pour des conneries de macho à la con_!
+0x0223E83B         = ~z~Ouais, cool, mec.
+0x62E461DE         = ~z~Chaque chose en son temps.
+0x15E35148         = ~z~On sait déjà qui sont les rois des enculés, mec_!
+0x8CEA00F2         = ~z~Ton putain de pote de Grove Street, Smoke,
+0xFBED3064         = ~z~et ces connards de flics, Tenpenny et Pulaski_!
+0x6589A5C7         = ~z~Smoke, c'est un dealer, mec_!
+0x128E9551         = ~z~Non, pas Smoke, mec, y déconne avec CRASH,
+0x8B87C4EB         = ~z~mais y déconne pas avec la dope.
+0xFC80F47D         = ~z~C'est toi qui déconnes, CJ_! Comment tu crois qu'il s'est payé sa nouvelle baraque, hein_?
+0x6C3FE9EC         = ~z~Oublie ces conneries de fidélité "à la vie à la mort" et ouvre les yeux_!
+0x1B38D97A         = ~z~Le bruit court dans la rue que deux fois par semaine,
+0x49C9321D         = ~z~Smoke envoie une caisse à San Fierro
+0x3ECE028B         = ~z~et qu'elle revient le coffre bourré de blanche.
+0xA7C75331         = ~z~Merde, faut que je surveille l'autoroute de San Fierro.
+0xD0C063A7         = ~z~Je trouverai peut-être que'que chose.
+0x4EA4F604         = ~z~Restez planqués, je reviens bientôt.

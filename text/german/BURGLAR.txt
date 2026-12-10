@@ -1,0 +1,36 @@
+# german.gxt, table BURGLAR: 33 texts, in the file's order (TDAT)
+# each line: 0x<key hash> <key name, where known> = <text>; tools/gxt.py (sa_modern) compiles these back
+
+0xBA2FDC8B BURG23  = Drücke ~k~~VEHICLE_ENTER_EXIT~, um einen Gegenstand aufzuheben.
+0x244B4928 BURG24  = Drücke ~k~~VEHICLE_ENTER_EXIT~, um Gegenstand in Truck zu legen.
+0x16892BF2 BURG4   = ~s~Lade die Ware in der ~y~Garage~s~ ab oder such dir ein Haus für einen Einbruch.
+0x66E3DF7D BURG1   = ~s~Steig in den ~b~Truck~s~ und fahr in die Garage, um dort die Ware abzuladen.
+0xFFEA8EC7 BURG2   = ~s~Es ist heller Tag! Nicht der ideale Zeitpunkt für Einbrüche! Liefere das, was du bereits gestohlen hast, innerhalb der vorgegebenen Zeit ab.
+0x88EDBE51 BURG3   = ZEIT
+0xA9442919 BURG62  = ~r~Du hast die Maske nicht mehr.
+0x304D78A3 BURG61  = COPS
+0x23268D31         = Ich gebe dir $~1~ dafür.
+0x5421BDA7         = Ich gebe dir $~1~ für das ganze Zeug.
+0x6C671BF6 BURG50  = ~s~Du musst die Bullen abhängen, bevor du die Ware abladen kannst.
+0x1B602B60 BURG51  = GELD
+0x82697ADA BURG52  = TAGESLICHT
+0xF56E4A4C BURG53  = ~r~Du hast keine Zeit mehr. Komm in einer anderen Nacht wieder und bring den Job zu Ende.
+0x6B0ADFEF BURG54  = Einbrechermissionen abgeschlossen: $~1~
+0x1C0DEF79 BURG55  = ~s~Du bist entdeckt worden!
+0xCA9DDA3E B_FAIL1 = Einbrechermission beendet.
+0x8504BEC3         = ~s~Der ~y~Ausgang~s~ ist auf dem Radar dargestellt.
+0xF2038E55 BURG57  = ~s~Bring den Gegenstand zu dem Lastwagen.
+0x62BC93C4 BURG58  = ~s~Du hast ~1~ Sekunden, um aus dem Haus herauszukommen!
+0x15BBA352 BURG59  = ~s~Du hast ~1~ Sekunde, um aus dem Haus herauszukommen!
+0x474A4835 BURG60  = ~s~Die Bullen sind im Anmarsch!
+0xD35E1945 BURG36  = ~s~Diese Ladung: ~1~ Gegenstände = $~1~
+0xA45929D3 BURG37  = GESAMT: ~1~ Gegenstände im Wert von $~1~
+0x43E104D4 BURG39  = ~s~Diese Ladung: ~1~ Gegenstand = $~1~
+0x534C79BE BURG25  = Lärm
+0xCA452804 BURG26  = ~s~Lade die Beute in der ~y~Garage~s~ ab.
+0xBD421892 BURG27  = ~s~Belade den ~b~Truck~s~ mit der Beute.
+0x5AFA3595 BURG29  = ~s~Such dir ein Haus, in das man einbrechen kann.
+0x3A3DBC70 BURG30  = ~s~Such dir etwas, was sich zu klauen lohnt.
+0x4D3A8CE6 BURG31  = ~s~Such dir ein Haus für einen Bruch oder steig in den ~b~Truck~s~ und lade ab, was du bereits ergattert hast.
+0x757C2AB7 BURG40  = ~s~Parke den Truck in der ~y~Garage~s~.
+0x027B1A21 BURG41  = ~r~Einbrecher-Mission abgebrochen!

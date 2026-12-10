@@ -1,0 +1,26 @@
+# french.gxt, table LOWR: 23 texts, in the file's order (TDAT)
+# each line: 0x<key hash> <key name, where known> = <text>; tools/gxt.py (sa_modern) compiles these back
+
+0x91E8C57A LOW_37  = ~k~~PED_JUMPING~ Augmenter la mise~N~~k~~PED_FIREWEAPON~ Réduire la mise~N~~k~~PED_SPRINT~ Continuer~N~~k~~VEHICLE_ENTER_EXIT~ Quitter
+0x4DD0C6D4         = Utilise les contrôles spéciaux pour activer la suspension hydraulique.
+0xFFF4C4AD LOW_26  = Utilise les contrôles de suspension dans la direction indiquée.
+0x88F3F43B         = Essaie de bouger la suspension en rythme avec la musique.
+0x0157D8EB LOW_38  = ~s~T'as besoin de ~1~$ pour participer.
+0xCDC2A62F LOW_06  = Encore toi_!
+0xBAC596B9 LOW_07  = Choisis ta mise.
+0x2A7A8B28         = Cette fois, je compte bien gagner.
+0x11FAA581         = Sympa, la caisse_! Je peux me joindre à vous_?
+0x66FD9517         = Tu dois faire bouger ta suspension hydraulique en rythme avec la musique.
+0x184CE9AA         = Prends mon pognon.
+0x6F4BD93C         = Si ça te dis de remettre ça, il y a un contact au vendeur de tacos. Il te dira où et quand.
+0x0F8C50D9         = T'as rebondis comme une veille merde.
+0x788B604F         = Reviens quand t'auras encore de la thune à perdre.
+0xBDA852A0         = ~s~Va à la ~y~réunion de lowriders~s~.
+0x23CCC703 LOW_04  = ~r~ Tout le monde se barre parce que t'as attaqué un membre du groupe.
+0x54CBF795         = ~s~Il te faut une caisse à suspension hydraulique pour participer.
+0x8F9E3022         = ~s~Remonte dans le ~b~lowrider~s~.
+0xE18231F5 LOW_32  = ~r~Tout le monde se barre parce que t'as fait le con avec une de leurs caisses.
+0x96850163 LOW_33  = ~r~T'as perdu le défi des lowriders.
+0x08E194C0 LOW_34  = ~r~Ton lowrider est niqué.
+0x7FE6A456 LOW_35  = ~r~Tout le monde s'est barré.
+0xE6EFF5EC LOW_36  = ~s~Il te faut un lowrider à suspension hydraulique.

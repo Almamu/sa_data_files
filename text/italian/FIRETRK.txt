@@ -1,0 +1,20 @@
+# italian.gxt, table FIRETRK: 17 texts, in the file's order (TDAT)
+# each line: 0x<key hash> <key name, where known> = <text>; tools/gxt.py (sa_modern) compiles these back
+
+0xA0195DC0 SIREN_1 = Per accendere le sirene del veicolo premi ~k~~VEHICLE_HORN~.
+0x39100C7A         = Per accendere le sirene del veicolo premi ~k~~VEHICLE_HORN~.
+0x62A1D8BE         = Usa ~k~~PED_FIREWEAPON~ per sparare con il cannone ad acqua e i comandi della visuale per mirare.
+0x12CB2C31 SPRAY_1 = Usa ~k~~PED_FIREWEAPON~ o ~k~~VEHICLE_FIREWEAPON_ALT~ per sparare con il cannone ad acqua e i comandi della visuale per mirare.
+0x16421C27 FLEV    = LIVELLO
+0x57890D20 FIRTIME = TEMPO RIMASTO
+0xD0DC9F01 F_FAIL3 = ~r~C'è stato un decesso.
+0x4EB80AA2 F_FAIL4 = ~r~Un veicolo è rimasto distrutto.
+0x0D99B437 F_PASS1 = Incendio spento!
+0xA7DBAF97 F_FAIL2 = ~r~Sei arrivato tardi!
+0x54A98DB2 F_CANC  = ~r~Missione Pompiere annullata!
+0xFD503423 F_EXTIN = Incendi
+0x169FBAC2 F_START = ~s~~b~Veicolo~s~ in fiamme nella zona ~a~. Vai a spegnere l'incendio.
+0x815442A5 FIREPRO = ~s~Missione Pompiere livello 12 completata. Ora sei completamente ignifugo!
+0x3ED2FE2D F_FAIL1 = ~s~Missione Pompiere~n~terminata.
+0x2B472F15 F_STAR1 = ~s~Veicoli in fiamme nella zona di ~a~. Vai a spegnere il fuoco.
+0xF793F3EF F_COMP1 = Missioni: ~1~ $

@@ -1,0 +1,37 @@
+# french.gxt, table FARLIE5: 34 texts, in the file's order (TDAT)
+# each line: 0x<key hash> <key name, where known> = <text>; tools/gxt.py (sa_modern) compiles these back
+
+0x8CADCC9B         = ~z~Je suis très honoré de partager ma maison avec vous,
+0xFBAAFC0D         = ~z~mais on devrait attirer ces lézards en plein soleil_!
+0x62A3ADB7         = ~z~On a été suivis jusqu'ici. Les Da Nang Boys surveillent cet appartement.
+0x15A49D21         = ~z~Dès que nous partirons, ils essaieront de nous assassiner.
+0x8BC00882         = ~z~C'est quoi le problème, y a qu'à foncer hors d'ici,
+0xFCC73814         = ~z~les mener jusqu'à un endroit bien tranquille et botter leurs petits culs de Bridés... enfin, je...
+0x65CE69AE         = ~z~Y a pas de mal...
+0x12C95938         = ~z~Ecoutez, tant qu'ils goberont que M. Farlie que voici est assis à l'arrière,
+0x827644A9         = ~z~ils me suivront partout.
+0xF571743F         = ~z~Ensuite, vous pourrez sortir peinards. C'est pas compliqué.
+0x95B6FDDA         = ~z~CJ, t'es un génie_!
+0xE2B1CD4C         = ~z~Votre succès sera récompensé, M. Johnson.
+0x7BB89CF6         = ~z~J'espère bien_!
+0x0CBFAC60         = ~z~Nous vous trouvons très drôle.
+0x8B334BFC FAR5_AA = ~z~C'est un leurre_! On retourne à Chinatown_!
+0x123A1A46 FAR5_AB = ~z~Cette caisse était qu'un leurre_!
+0x653D2AD0         = ~z~C'est un putain d'leurre_!
+0xA01E183F FAR5_BA = ~z~Allez, putain... petits-petits-petits... par ici...
+0x39174985 FAR5_BB = ~z~On dirait qu'ils vont passer à l'action_!
+0xA35353CA DRV6_2  = ~s~Suis les ~r~points de passage~s~ à travers la campagne.
+0xD454635C DRV6_3  = ~s~Nique les bécanes qui te poursuivent_!
+0x4386BAD4 DRV6_8  = ~s~Monte dans la caisse qui servira de ~b~leurre~s~.
+0x34818A42         = ~s~Sors pas de la caisse, sinon tu seras grillé.
+0x783D93A0 DRV6_18 = Dégâts
+0x0F3AA336 DRV6_19 = ~s~Roule vers la ~y~campagne~s~.
+0x3A5A0270         = ~s~Va chercher la ~b~caisse qui servira de leurre~s~.
+0x4A30F6FF DRV6_4  = ~s~Si les portières sont trop endommagées, les bikers pourront voir l'intérieur de la caisse.
+0x3D37C669         = Dégâts des portières_:
+0xA43E97D3 DRV6_6  = ~s~La caisse a morflé. On peut presque voir l'intérieur_!
+0xD339A745 DRV6_7  = ~r~Tu t'es grillé_!
+0x01E12B04 DRV6_11 = ~r~La caisse-leurre est foutue_!
+0x068CEF1D DRV6_15 = ~s~Laisse pas les bikers regarder à l'intérieur de la caisse trop longtemps, sinon tu seras grillé_!
+0x9F85BEA7 DRV6_16 = ~s~Les bikers peuvent voir l'intérieur de la caisse_! Les laisse pas s'approcher des portières_!
+0xE8828E31 DRV6_17 = ~s~Ne quitte pas la caisse.

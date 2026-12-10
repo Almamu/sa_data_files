@@ -1,0 +1,27 @@
+# french.gxt, table DSERT12: 24 texts, in the file's order (TDAT)
+# each line: 0x<key hash> <key name, where known> = <text>; tools/gxt.py (sa_modern) compiles these back
+
+0x95923CA5         = ~z~Yo.
+0xE2950C33         = ~z~CJ. J'ai mis le nez où il fallait pas, cette fois_!
+0x7B9C5D89         = ~z~Je t'avais prévenu à propos de cette merde, mec_!
+0x0C9B6D1F         = ~z~Laisse tomber la coke_!
+0x92FFF8BC         = ~z~Non, je cause pas de ça.
+0xE5F8C82A         = ~z~Le gouvernement de l'ombre veut se débarrasser de moi_!
+0x7CF19990         = ~z~Yo, parle plus fort_!
+0x0BF6A906         = ~z~Je suis à Bayside,
+0x9B49B497         = ~z~et la ville grouille de mecs en costume noir_!
+0xEC4E8401         = ~z~J'ai besoin de ton aide, CJ_!
+0x8C890DE4         = ~z~J'ai pris des champignons, mais ça m'a pas calmé du tout_!
+0xFB8E3D72         = ~z~CJ_! Ils veulent ma peau_!
+0x62876CC8         = ~z~Yo, du calme, mec, j'arrive_!
+0x15805C5E         = ~z~Carl.
+0x8BE4C9FD         = ~z~Yo, faut aller sauver Truth. On décolle_!
+0xFCE3F96B         = ~z~Y a un changement dans les plans_!
+0x65EAA8D1         = ~z~En route_!
+0xF174B0B4         = Les agents fédéraux poursuivent Truth parce qu'il traînait près de la Zone 51_!
+0x687DE10E         = Escorte Truth et bute tous ceux qui veulent le descendre.
+0x1F7AD198         = Etat hélico
+0x811E443B         = Santé de Truth
+0xF61974AD         = Escorte la caisse de Truth jusqu'à ce qu'il soit en sécurité.
+0x6F102517         = Truth est mort_!
+0x18171581         = La caisse de Truth est détruite, comment y fait pour se tirer, maintenant_?

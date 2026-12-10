@@ -1,0 +1,36 @@
+# french.gxt, table BURGLAR: 33 texts, in the file's order (TDAT)
+# each line: 0x<key hash> <key name, where known> = <text>; tools/gxt.py (sa_modern) compiles these back
+
+0xBA2FDC8B BURG23  = Appuie sur ~k~~VEHICLE_ENTER_EXIT~ pour prendre un objet.
+0x244B4928 BURG24  = Appuie sur ~k~~VEHICLE_ENTER_EXIT~ pour placer l'objet dans le camion.
+0x16892BF2 BURG4   = ~s~Va décharger les marchandises au ~y~box~s~, ou trouve une maison à cambrioler.
+0x66E3DF7D BURG1   = ~s~Grimpe dans le ~b~camion~s~ et va décharger les marchandises dans le garage.
+0xFFEA8EC7 BURG2   = ~s~Il fait jour_! C'est pas le moment de pénétrer chez les gens_! Va décharger ce que t'as déjà volé avant la fin du temps imparti_!
+0x88EDBE51 BURG3   = TEMPS
+0xA9442919 BURG62  = ~r~T'as plus le passe-montagne.
+0x304D78A3 BURG61  = FLICS
+0x23268D31         = Je t'en offre ~1~$.
+0x5421BDA7         = Je t'offre ~1~$ pour le tout.
+0x6C671BF6 BURG50  = ~s~Tu dois semer les flics avant de pouvoir décharger la marchandise.
+0x1B602B60 BURG51  = CASH
+0x82697ADA BURG52  = IL FAIT JOUR
+0xF56E4A4C BURG53  = ~r~T'as plus le temps, reviens une autre nuit pour finir le boulot.
+0x6B0ADFEF BURG54  = Missions Cambriolage terminées_: ~1~$
+0x1C0DEF79 BURG55  = ~s~Tu t'es fait repérer_!
+0xCA9DDA3E B_FAIL1 = Fin de la mission Cambriolage.
+0x8504BEC3         = ~s~La ~y~sortie~s~ est affichée sur le radar.
+0xF2038E55 BURG57  = ~s~Rapporte l'objet jusqu'au camion.
+0x62BC93C4 BURG58  = ~s~T'as ~1~ secondes pour sortir de la maison_!
+0x15BBA352 BURG59  = ~s~T'as ~1~ seconde pour sortir de la maison_!
+0x474A4835 BURG60  = ~s~Les flics sont en route_!
+0xD35E1945 BURG36  = ~s~Cargaison_: ~1~ objets ~1~$
+0xA45929D3 BURG37  = TOTAL_: ~1~ objets d'une valeur de ~1~$
+0x43E104D4 BURG39  = ~s~Cargaison_: ~1~ objet ~1~$
+0x534C79BE BURG25  = Bruit
+0xCA452804 BURG26  = ~s~Va décharger les marchandises dans le ~y~box~s~.
+0xBD421892 BURG27  = ~s~Mets les marchandises dans le ~b~camion~s~.
+0x5AFA3595 BURG29  = ~s~Trouve une baraque à cambrioler.
+0x3A3DBC70 BURG30  = ~s~Trouve quelque chose d'intéressant à piquer.
+0x4D3A8CE6 BURG31  = ~s~Trouve une baraque à cambrioler ou monte dans le ~b~camion~s~ et va décharger ce que t'as déjà chouré.
+0x757C2AB7 BURG40  = ~s~Gare le camion dans le ~y~box~s~.
+0x027B1A21 BURG41  = ~r~Mission Cambriolage annulée_!

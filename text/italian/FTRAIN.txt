@@ -1,0 +1,17 @@
+# italian.gxt, table FTRAIN: 14 texts, in the file's order (TDAT)
+# each line: 0x<key hash> <key name, where known> = <text>; tools/gxt.py (sa_modern) compiles these back
+
+0x1C06F216 FREI_16 = Il lavoro del treno merci è stato completato. Puoi ripetere la missione per raccogliere altri soldi.
+0x5EFDAD9B FREI_X  = Missione treno merci
+0x850FA3AC FREI_15 = Livello ~1~ completato
+0xF5655723 FREI_10 = Distanza
+0x826267B5 FREI_11 = Velocità
+0x1B6B360F FREI_12 = ~s~Se vai troppo veloce, rischi di deragliare!
+0x6C6C0699 FREI_13 = ~s~Frena in anticipo o sorpasserai la stazione.
+0xF208933A FREI_14 = Tempo
+0x0270074E FREI_02 = ~r~Missione di trasporto annullata!
+0x757737D8 FREI_03 = ~s~Porta il carico alle stazioni entro il tempo limite!
+0xEB13A27B FREI_04 = Missione di trasporto livello ~1~
+0x9C1492ED FREI_05 = +~1~ secondi
+0x051DC357 FREI_06 = ~r~Hai mancato la consegna!
+0x721AF3C1 FREI_07 = CARICO CONSEGNATO!~n~~1~_$

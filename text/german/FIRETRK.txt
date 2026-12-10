@@ -1,0 +1,20 @@
+# german.gxt, table FIRETRK: 17 texts, in the file's order (TDAT)
+# each line: 0x<key hash> <key name, where known> = <text>; tools/gxt.py (sa_modern) compiles these back
+
+0xA0195DC0 SIREN_1 = Um die Sirene anzuschalten, tippe auf ~k~~VEHICLE_HORN~.
+0x39100C7A         = Um die Sirene anzuschalten, tippe auf ~k~~VEHICLE_HORN~.
+0x62A1D8BE         = Benutze ~k~~PED_FIREWEAPON~, um die Löschkanone zu betätigen, und die Kamerakontrolle, um damit zu zielen.
+0x12CB2C31 SPRAY_1 = Benutze ~k~~PED_FIREWEAPON~ oder ~k~~VEHICLE_FIREWEAPON_ALT~, um die Löschkanone zu betätigen, und die Kamerakontrolle, um damit zu zielen.
+0x16421C27 FLEV    = LEVEL
+0x57890D20 FIRTIME = ZEIT
+0xD0DC9F01 F_FAIL3 = ~r~Es hat einen Toten gegeben.
+0x4EB80AA2 F_FAIL4 = ~r~Ein Fahrzeug ist zerstört worden.
+0x0D99B437 F_PASS1 = Brand gelöscht!
+0xA7DBAF97 F_FAIL2 = ~r~Du kommst zu spät!
+0x54A98DB2 F_CANC  = ~r~Feuerwehr-Mission abgebrochen!
+0xFD503423 F_EXTIN = Brände
+0x169FBAC2 F_START = ~s~~b~Brennendes Fahrzeug~s~ in der Gegend um ~a~ gemeldet. Fahr hin und lösche den Brand.
+0x815442A5 FIREPRO = ~s~Feuerwehr-Mission Level 12 abgeschlossen. Jetzt bist du absolut feuerfest!!
+0x3ED2FE2D F_FAIL1 = ~s~Feuerwehr-Mission~n~ beendet.
+0x2B472F15 F_STAR1 = ~s~~b~Brennende Fahrzeuge~s~ in der Gegend um ~a~ gemeldet. Fahr hin und lösche den Brand.
+0xF793F3EF F_COMP1 = Feuerwehr-Missionen abgeschlossen: $~1~

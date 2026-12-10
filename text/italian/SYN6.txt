@@ -1,0 +1,17 @@
+# italian.gxt, table SYN6: 14 texts, in the file's order (TDAT)
+# each line: 0x<key hash> <key name, where known> = <text>; tools/gxt.py (sa_modern) compiles these back
+
+0xC5E5C691 SYN6_20 = ~s~Vai alla superstrada e abbatti quell'~r~elicottero~s~.
+0x80D49485 SYN6_01 = ~s~Toreno sta salendo a bordo di un elicottero da un ~y~eliscalo~s~ vicino. Vai là e fermalo.
+0x19DDC53F SYN6_02 = ~s~Gli uomini di Toreno possiedono un ~g~arsenale di armi pesanti~s~. Impossessatene!
+0x6EDAF5A9 SYN6_03 = ~s~L'elicottero è in volo! Prendi quel ~g~lanciarazzi~s~ per abbatterlo!
+0xF0BE600A SYN6_04 = ~s~ Segui quell'~r~elicottero~s~ e abbattilo! Usa qualsiasi mezzo!
+0x87B9509C SYN6_05 = Elicottero
+0x1EB00126 SYN6_06 = ~r~Non sei riuscito a distruggere l'elicottero!
+0x69B731B0 SYN6_07 = ~s~È un'imboscata! Quell'~r~elicottero~s~ non deve fuggire!
+0xF9082C21 SYN6_08 = ~r~Troppo tardi! L'elicottero di Toreno è fuori portata!
+0x8E0F1CB7 SYN6_09 = ~s~Eccellente. Toreno non può essere sopravvissuto all'esplosione.
+0xEEC89552 SYN6_10 = ~r~Toreno ti ha ingannato! Se n'è andato e ora sei nei guai!
+0x99CFA5C4 SYN6_11 = ~s~Insegui l'~r~elicottero~s~ e usa il lanciarazzi per distruggerlo!
+0x00C6F47E SYN6_12 = ~r~L'elicottero~s~ di ~s~Toreno si sta allontanando troppo! Forza!
+0x77C1C4E8 SYN6_13 = ~s~Bene. Avvicinati all'~r~elicottero~s~ e abbattilo.

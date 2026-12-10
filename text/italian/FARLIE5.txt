@@ -1,0 +1,37 @@
+# italian.gxt, table FARLIE5: 34 texts, in the file's order (TDAT)
+# each line: 0x<key hash> <key name, where known> = <text>; tools/gxt.py (sa_modern) compiles these back
+
+0x8CADCC9B         = ~z~Sono onorato di accoglierla in casa mia,
+0xFBAAFC0D         = ~z~ma dovremmo attirare quelle lucertole al sole!
+0x62A3ADB7         = ~z~I Da Nang Boys ci hanno seguito e sorvegliano l'appartamento.
+0x15A49D21         = ~z~Non appena usciremo, tenteranno di ucciderci.
+0x8BC00882         = ~z~E allora? Dobbiamo solo uscire, attirarli in un posto
+0xFCC73814         = ~z~tranquillo e rompere quelle loro teste gialle. Senza offesa.
+0x65CE69AE         = ~z~Nessuna offesa.
+0x12C95938         = ~z~Finché penseranno che Mr. Farlie si trova dietro,
+0x827644A9         = ~z~mi seguiranno dappertutto.
+0xF571743F         = ~z~Dopo un po', potrete uscire senza problemi.
+0x95B6FDDA         = ~z~Fantastico.
+0xE2B1CD4C         = ~z~Se ci riuscirà, signor Johnson, sarà premiato.
+0x7BB89CF6         = ~z~Nientemeno!
+0x8B334BFC FAR5_AA = ~z~È un'esca. Torniamo a Chinatown!
+0x123A1A46 FAR5_AB = ~z~Quest'auto è un'esca!
+0x653D2AD0         = ~z~È una fottuta esca!
+0xA01E183F FAR5_BA = ~z~Dai ragazzi, abboccate...
+0x39174985 FAR5_BB = ~z~Sembra che stiano per fare la loro mossa!
+0x0CBFAC60         = ~z~Ti troviamo buffo.
+0xA35353CA DRV6_2  = ~s~Segui i ~r~checkpoint~s~ per la campagna.
+0xD454635C DRV6_3  = ~s~Sbarazzati delle moto che t'inseguono.
+0x4386BAD4 DRV6_8  = ~s~Sali sulla ~b~macchina-esca~s~.
+0x34818A42         = ~s~Non lasciare l'auto, bruceresti la tua copertura.
+0x783D93A0 DRV6_18 = Danno
+0x0F3AA336 DRV6_19 = ~s~Guida fino alla ~y~campagna~s~.
+0x3A5A0270         = ~s~Recupera una ~b~macchina esca.
+0x4A30F6FF DRV6_4  = ~s~Se le portiere si danneggeranno troppo, i motociclisti saranno in grado di vedere dentro l'auto.
+0x3D37C669         = Danno portiere:
+0xA43E97D3 DRV6_6  = ~s~La macchina è quasi danneggiata abbastanza da poterci vedere dentro!
+0xD339A745 DRV6_7  = ~r~Hai fatto saltare la tua copertura!
+0x01E12B04 DRV6_11 = ~r~La macchina esca è stata distrutta!
+0x068CEF1D DRV6_15 = ~s~Non lasciare che i motociclisti guardino troppo a lungo dentro la macchina altrimenti la tua copertura salterà.
+0x9F85BEA7 DRV6_16 = ~s~I motociclisti possono vedere dentro la macchina! Tienili lontani dalle portiere.
+0xE8828E31 DRV6_17 = ~s~Non abbandonare la macchina esca.

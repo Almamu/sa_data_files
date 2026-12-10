@@ -1,0 +1,26 @@
+# italian.gxt, table LOWR: 23 texts, in the file's order (TDAT)
+# each line: 0x<key hash> <key name, where known> = <text>; tools/gxt.py (sa_modern) compiles these back
+
+0x91E8C57A LOW_37  = ~k~~PED_JUMPING~ Aumenta la posta~N~~k~~PED_FIREWEAPON~ Riduci la posta~N~~k~~PED_SPRINT~ Procedi~N~~k~~VEHICLE_ENTER_EXIT~ Esci
+0x4DD0C6D4         = Usa i comandi speciali per azionare il sistema idraulico dell'auto.
+0xFFF4C4AD LOW_26  = Usa i comandi speciali nella direzione indicata.
+0x88F3F43B         = Prova a muovere la sospensione a tempo di musica.
+0x0157D8EB LOW_38  = ~s~Hai bisogno di ~1~ $ per competere.
+0xCDC2A62F LOW_06  = Ancora tu!
+0xBAC596B9 LOW_07  = Fai la tua puntata.
+0x2A7A8B28         = Questa volta non perderò.
+0x11FAA581         = Bella bestia! Posso unirmi?
+0x66FD9517         = Devi usare il sistema idraulico dell'auto a ritmo di musica.
+0x184CE9AA         = Prendi i soldi e smamma.
+0x6F4BD93C         = Se ne vuoi ancora, c'è un contatto allo stand dei taco, ti dirà quando e dove.
+0x0F8C50D9         = Hai un pessimo senso del ritmo.
+0x788B604F         = Torna quando sarai pronto per perdere altro denaro.
+0xBDA852A0         = ~s~Vai al ~y~raduno di auto truccate~s~.
+0x23CCC703 LOW_04  = ~r~Il raduno si sta dileguando perché hai attaccato un membro del gruppo.
+0x54CBF795         = ~s~Per gareggiare hai bisogno di un'auto con sospensioni idrauliche.
+0x8F9E3022         = ~s~Torna sulla ~b~auto truccata~s~.
+0xE18231F5 LOW_32  = ~r~Il raduno si sta dileguando perché hai manomesso una delle loro auto.
+0x96850163 LOW_33  = ~r~Hai perso la sfida delle auto truccate.
+0x08E194C0 LOW_34  = ~r~La tua auto truccata è a pezzi.
+0x7FE6A456 LOW_35  = ~r~Il raduno delle auto truccate si è dileguato.
+0xE6EFF5EC LOW_36  = ~s~Hai bisogno di un'auto truccata con sistema idraulico.

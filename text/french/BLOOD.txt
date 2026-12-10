@@ -1,0 +1,15 @@
+# french.gxt, table BLOOD: 12 texts, in the file's order (TDAT)
+# each line: 0x<key hash> <key name, where known> = <text>; tools/gxt.py (sa_modern) compiles these back
+
+0x802CD0A7 BLOD_10 = ~s~Le compte à rebours commence à 30 secondes.
+0xF72BE031 BLOD_11 = ~s~Le temps fixé pour gagner est d'1 minute.
+0x6E22B18B BLOD_12 = ~s~Le temps fixé pour gagner est d'~1~ minutes.
+0xEE30D170 BLOD_01 = ~s~Passe par les points de passage pour augmenter ton temps total.
+0x773980CA BLOD_02 = ~s~Tu perdras si ton temps total atteint zéro.
+0x003EB05C BLOD_03 = ~s~Pour gagner, ton temps total doit dépasser le temps fixé_!
+0x9E5A25FF         = ~s~Récupère des améliorations pour ta caisse et augmente ainsi tes chances de gagner.
+0xE95D1569 BLOD_05 = ~r~T'as plus de temps_!
+0x705444D3 BLOD_06 = Résultats
+0x07537445 BLOD_07 = Nouveau meilleur temps (min.)_:
+0x97EC69D4 BLOD_08 = Caisses détruites_:
+0xE0EB5942 BLOD_09 = ~1~

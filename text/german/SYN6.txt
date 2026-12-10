@@ -1,0 +1,17 @@
+# german.gxt, table SYN6: 14 texts, in the file's order (TDAT)
+# each line: 0x<key hash> <key name, where known> = <text>; tools/gxt.py (sa_modern) compiles these back
+
+0xC5E5C691 SYN6_20 = ~s~Begib dich zum Freeway und schieße diesen ~r~Helikopter~s~ ab.
+0x80D49485 SYN6_01 = ~s~Toreno steigt auf einem ~y~Heli-Landeplatz~s~ in der Nähe in einen Helikopter. Du musst da hin und ihn aufhalten.
+0x19DDC53F SYN6_02 = ~s~Torenos Männer haben ~g~schwere Waffen~s~. Jag sie ihnen ab!
+0x6EDAF5A9 SYN6_03 = ~s~Der Helikopter ist in der Luft! Schnapp dir den ~g~Raketenwerfer~s~ und hol das Ding runter!
+0xF0BE600A SYN6_04 = ~s~ Folge dem ~r~Helikopter~s~ und hol ihn runter! Ganz egal wie!
+0x87B9509C SYN6_05 = Heli
+0x1EB00126 SYN6_06 = ~r~Du hast es nicht geschafft, den Helikopter zu zerstören!
+0x69B731B0 SYN6_07 = ~s~Das ist ein Hinterhalt! Lass den ~r~Helikopter~s~ nicht entkommen!
+0xF9082C21 SYN6_08 = ~r~Zu spät! Torenos Helikopter ist inzwischen außer Reichweite!
+0x8E0F1CB7 SYN6_09 = ~s~Ausgezeichnet. Diesen Feuerball kann Toreno unmöglich überlebt haben.
+0xEEC89552 SYN6_10 = ~r~Toreno hat dich reingelegt! Er ist abgehauen und jetzt steckst du in der Scheiße!
+0x99CFA5C4 SYN6_11 = ~s~Verfolge den ~r~Helikopter~s~ und zerstöre ihn mit dem Raketenwerfer!
+0x00C6F47E SYN6_12 = ~s~Gleich ist Torenos ~r~Helikopter~s~ außer Reichweite! Bleib dran!
+0x77C1C4E8 SYN6_13 = ~s~Gut. Geh nahe an den ~r~Helikopter~s~ ran und schieß ihn ab.

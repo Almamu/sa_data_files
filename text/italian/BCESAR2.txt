@@ -1,0 +1,28 @@
+# italian.gxt, table BCESAR2: 25 texts, in the file's order (TDAT)
+# each line: 0x<key hash> <key name, where known> = <text>; tools/gxt.py (sa_modern) compiles these back
+
+0x7BFF509F         = ~z~Ehi, Carl.
+0x0CF86009         = ~z~Come stai, sorella?
+0x95F131B3         = ~z~Meglio. Grazie per essere passato.
+0xE2F60125         = ~z~Non finisce qui, capito? L'ho fatto per la mia donna.
+0x7C929486         = ~z~Ma ora me ne torno dritto a casa
+0x0B95A410         = ~z~per stendere qualche fottuto trafficante di droga!
+0x929CF5AA         = ~z~Ah, sì? Prova a entrare nel quartiere con la cresta alta
+0xE59BC53C         = ~z~e vedrai in quanti pezzi ti faranno.
+0x7524D8AD         = ~z~E io non ti voglio perdere perché fai stronzate da macho!
+0x0223E83B         = ~z~Datti una calmata, eh?
+0x62E461DE         = ~z~Ci penseremo al momento giusto.
+0x15E35148         = ~z~Lo sappiamo già chi sono i cattivi del cazzo! Quel fetente
+0x8CEA00F2         = ~z~di Smoke, il tuo compare di Grove Street
+0xFBED3064         = ~z~e quei maiali di Tenpenny e Pulaski!
+0x6589A5C7         = ~z~Smoke è un trafficante!
+0x128E9551         = ~z~Non Smoke. Se la fa con gli sbirri
+0x8B87C4EB         = ~z~ma non si occupa di droga.
+0xFC80F47D         = ~z~Cazzo, CJ! Secondo te come ha fatto a comprarsi la casa nuova?
+0x6C3FE9EC         = ~z~Lascia stare quella stronzata dei compagni per la vita e guardati in giro.
+0x1B38D97A         = ~z~Per le strade corre voce che Smoke
+0x49C9321D         = ~z~mandi due volte alla settimana a San Fierro
+0x3ECE028B         = ~z~un'auto che torna indietro carica di neve.
+0xA7C75331         = ~z~Merda. Dovrò tenere d'occhio la statale per San Fierro.
+0xD0C063A7         = ~z~Forse scoprirò qualcosa.
+0x4EA4F604         = ~z~Tu rimani tranquillo. Tornerò.
