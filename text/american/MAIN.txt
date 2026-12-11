@@ -1639,7 +1639,7 @@
 0xFDCF7C7C         = Setup 3
 0x63ABE9DF         = Setup 4
 0x1B422E1C         = Controller Type
-0x47B84082         = Vibration
+0x47B84082 FEC_VIB = Vibration
 0xE4A3A832 FEL_ENG = English
 0xEE9C2A1A FEL_FRE = French
 0x690E417C FEL_GER = German
