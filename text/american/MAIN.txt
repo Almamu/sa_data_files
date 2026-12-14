@@ -5459,3 +5459,6 @@ FED_CL5 = Pink
 FED_CL6 = Black
 FED_CL7 = Grey
 FED_CL8 = Dark Blue
+FED_SUW = START-UP WINDOW
+FED_SWS = Show
+FED_SWK = Skip

@@ -5462,3 +5462,6 @@ FED_CL5 = Rose
 FED_CL6 = Noir
 FED_CL7 = Gris
 FED_CL8 = Bleu foncé
+FED_SUW = FENÊTRE DE DÉMARRAGE
+FED_SWS = Afficher
+FED_SWK = Passer

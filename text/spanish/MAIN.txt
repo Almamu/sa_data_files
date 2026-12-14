@@ -5462,3 +5462,6 @@ FED_CL5 = Rosa
 FED_CL6 = Negro
 FED_CL7 = Gris
 FED_CL8 = Azul oscuro
+FED_SUW = VENTANA DE INICIO
+FED_SWS = Mostrar
+FED_SWK = Omitir
