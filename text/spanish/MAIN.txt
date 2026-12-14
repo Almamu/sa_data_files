@@ -5448,3 +5448,17 @@
 FED_HPG = Visor
 FED_HAS = FORMATO
 FED_HSC = TAMAÑO
+FED_STP = Subtítulos
+FED_SSZ = TAMAÑO
+FED_SCL = COLOR
+FED_SBG = FONDO
+FED_SOP = OPACIDAD
+FED_CL0 = Blanco
+FED_CL1 = Amarillo
+FED_CL2 = Cian
+FED_CL3 = Verde
+FED_CL4 = Naranja
+FED_CL5 = Rosa
+FED_CL6 = Negro
+FED_CL7 = Gris
+FED_CL8 = Azul oscuro
