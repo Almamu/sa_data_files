@@ -5461,3 +5461,5 @@ FED_CL8 = Dunkelblau
 FED_SUW = STARTFENSTER
 FED_SWS = Anzeigen
 FED_SWK = Überspringen
+FEM_SLN = Neuer Spielstand
+FEM_SLE = Keine Spielstände vorhanden

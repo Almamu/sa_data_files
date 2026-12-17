@@ -5465,3 +5465,5 @@ FED_CL8 = Azul oscuro
 FED_SUW = VENTANA DE INICIO
 FED_SWS = Mostrar
 FED_SWK = Omitir
+FEM_SLN = Nuevo archivo guardado
+FEM_SLE = No hay archivos guardados

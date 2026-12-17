@@ -5462,3 +5462,5 @@ FED_CL8 = Dark Blue
 FED_SUW = START-UP WINDOW
 FED_SWS = Show
 FED_SWK = Skip
+FEM_SLN = New Save File
+FEM_SLE = No Save Files Present
