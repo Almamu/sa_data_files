@@ -5463,3 +5463,5 @@ FED_CL8 = Blu scuro
 FED_SUW = FINESTRA D'AVVIO
 FED_SWS = Mostra
 FED_SWK = Salta
+FEM_SLN = Nuovo file di salvataggio
+FEM_SLE = Nessun file di salvataggio presente
