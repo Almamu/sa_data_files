@@ -5467,3 +5467,4 @@ FED_SWS = Afficher
 FED_SWK = Passer
 FEM_SLN = Nouveau fichier de sauvegarde
 FEM_SLE = Aucun fichier de sauvegarde
+FED_DTF = AFFICHER DANS LA BRUME

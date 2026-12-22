@@ -5465,3 +5465,4 @@ FED_SWS = Mostra
 FED_SWK = Salta
 FEM_SLN = Nuovo file di salvataggio
 FEM_SLE = Nessun file di salvataggio presente
+FED_DTF = DISEGNA NELLA NEBBIA

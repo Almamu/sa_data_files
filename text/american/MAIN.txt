@@ -5464,3 +5464,4 @@ FED_SWS = Show
 FED_SWK = Skip
 FEM_SLN = New Save File
 FEM_SLE = No Save Files Present
+FED_DTF = DRAW INTO FOG

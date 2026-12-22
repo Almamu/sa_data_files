@@ -5463,3 +5463,4 @@ FED_SWS = Anzeigen
 FED_SWK = Überspringen
 FEM_SLN = Neuer Spielstand
 FEM_SLE = Keine Spielstände vorhanden
+FED_DTF = IN DEN NEBEL ZEICHNEN
