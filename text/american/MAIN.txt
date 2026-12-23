@@ -5469,3 +5469,4 @@ FED_WMD = DISPLAY MODE
 FED_WMF = Full Screen
 FED_WMB = Borderless
 FED_WMW = Windowed
+FED_RSC = RENDER SCALE

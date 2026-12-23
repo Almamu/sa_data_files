@@ -5470,3 +5470,4 @@ FED_WMD = MODALITÀ
 FED_WMF = Schermo intero
 FED_WMB = Senza bordi
 FED_WMW = Finestra
+FED_RSC = SCALA 3D
