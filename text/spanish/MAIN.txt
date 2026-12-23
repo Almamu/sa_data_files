@@ -5472,3 +5472,4 @@ FED_WMD = PANTALLA
 FED_WMF = Completa
 FED_WMB = Sin bordes
 FED_WMW = Ventana
+FED_RSC = ESCALA 3D

@@ -5472,3 +5472,4 @@ FED_WMD = AFFICHAGE
 FED_WMF = Plein écran
 FED_WMB = Sans bordure
 FED_WMW = Fenêtré
+FED_RSC = ÉCHELLE 3D
