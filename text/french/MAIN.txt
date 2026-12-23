@@ -5473,3 +5473,6 @@ FED_WMF = Plein écran
 FED_WMB = Sans bordure
 FED_WMW = Fenêtré
 FED_RSC = ÉCHELLE 3D
+FED_DDP = Distance d'affichage
+FED_CSD = APPARITION VÉHICULES
+FED_PSD = APPARITION PIÉTONS

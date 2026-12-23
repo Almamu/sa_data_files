@@ -5471,3 +5471,6 @@ FED_WMF = Schermo intero
 FED_WMB = Senza bordi
 FED_WMW = Finestra
 FED_RSC = SCALA 3D
+FED_DDP = Limite visivo
+FED_CSD = COMPARSA VEICOLI
+FED_PSD = COMPARSA PEDONI

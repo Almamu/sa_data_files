@@ -5473,3 +5473,6 @@ FED_WMF = Completa
 FED_WMB = Sin bordes
 FED_WMW = Ventana
 FED_RSC = ESCALA 3D
+FED_DDP = Distancia de dibujado
+FED_CSD = APARICIÓN DE COCHES
+FED_PSD = APARICIÓN DE PEATONES
