@@ -5465,3 +5465,7 @@ FED_SWK = Skip
 FEM_SLN = New Save File
 FEM_SLE = No Save Files Present
 FED_DTF = DRAW INTO FOG
+FED_WMD = DISPLAY MODE
+FED_WMF = Full Screen
+FED_WMB = Borderless
+FED_WMW = Windowed
