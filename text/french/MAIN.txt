@@ -5468,3 +5468,7 @@ FED_SWK = Passer
 FEM_SLN = Nouveau fichier de sauvegarde
 FEM_SLE = Aucun fichier de sauvegarde
 FED_DTF = AFFICHER DANS LA BRUME
+FED_WMD = AFFICHAGE
+FED_WMF = Plein écran
+FED_WMB = Sans bordure
+FED_WMW = Fenêtré
