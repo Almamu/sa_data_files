@@ -5469,3 +5469,4 @@ FED_WMF = Vollbild
 FED_WMB = Randlos
 FED_WMW = Fenster
 FED_RSC = 3D-SKALIERUNG
+FEC_SSV = Screenshot gespeichert:
