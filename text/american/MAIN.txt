@@ -5470,3 +5470,4 @@ FED_WMF = Full Screen
 FED_WMB = Borderless
 FED_WMW = Windowed
 FED_RSC = RENDER SCALE
+FEC_SSV = Screenshot saved:
