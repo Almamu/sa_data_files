@@ -5470,6 +5470,7 @@ FED_WMF = Full Screen
 FED_WMB = Borderless
 FED_WMW = Windowed
 FED_RSC = RENDER SCALE
+FEC_SSV = Screenshot saved:
 FED_DDP = Draw Distance
 FED_CSD = CAR SPAWN DISTANCE
 FED_PSD = PED SPAWN DISTANCE

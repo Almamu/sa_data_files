@@ -5473,6 +5473,7 @@ FED_WMF = Plein écran
 FED_WMB = Sans bordure
 FED_WMW = Fenêtré
 FED_RSC = ÉCHELLE 3D
+FEC_SSV = Capture enregistrée :
 FED_DDP = Visibilité
 FED_CSD = APPARITION VÉHICULES
 FED_PSD = APPARITION PIÉTONS
