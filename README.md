@@ -33,5 +33,12 @@ is for the scripts).
   installer's `data3.cab`; the same installer's american.gxt and spanish.gxt are the US files byte for byte). Only
   languages with a `MAIN.txt` are built; a language without its base sources would keep its new texts in
   `text/<language>/additions.txt` until it has them.
+- **The PlayStation 2's files.** sa_modern's PS2 Visuals setting ([#5791](https://github.com/Almamu/sa_modern/issues/5791))
+  reads PS2 files where the PS2's look comes from them. Each is here as a text data file of its own, with a commit
+  saying where it came from (PS2 PAL SLES-52541 v1.03) and what was changed:
+  - `data/timecycp.dat`, the PS2's time cycle (its `CTimeCycle::Initialise` reads `DATA\TIMECYCP.DAT`). PC 1.0 ships it
+    too, unused, and the two are the same file byte for byte (sha256
+    `34989779a9868a0e54f64edb2b5813d65eabe18f1ecf01bcbb9188a5a6964584`), so the base's copy is the PS2's, unchanged. Its
+    post effect alphas are 127 where `timecyc.dat` has 255: the PS2's colour filter takes them as fractions of 128.
 
 Only text files are here: the binary IPLs inside `models/gta3.img`, the archives and the other binary files aren't.
