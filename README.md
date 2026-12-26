@@ -51,4 +51,15 @@ game, which the game reads as it is.
     from the player's own game, as the other unchanged files. Its post effect alphas are 127 where `timecyc.dat` has
     255: the PS2's colour filter takes them as fractions of 128.
 
+- **The PS2 asset set's fixes** (`ps2/`, [sa_modern#5949](https://github.com/Almamu/sa_modern/issues/5949)). sa_modern
+  can read the player's own PS2 disc (PAL SLES-52541 v1.03) in place of PC's map and models. Where one of the disc's
+  text files needs a fix, the fixed file is here whole under `ps2/`, at its path on the disc
+  (`ps2/DATA/MAPS/INTERIOR/GEN_INTB.IPL`), and the releases ship it as `ps2/...` in the game's folder, which the game
+  reads before the disc's. Nothing else of the disc is here.
+  - **The base is the disc**, which isn't in the repository: `ps2/originals.sha256` lists the sha256 of every text
+    file of its `DATA` folder (164 files: not the images, `MAIN.SCM` or the save icons), at their `ps2/` paths.
+  - **Every fix is "base, then fix":** the first commit adds the disc's file as it is (subject `base: <path> from the
+    PS2 disc`), which has to have the listed sha256, the second makes the fix; rebase-merged, as above. sa_modern's
+    `data-files.py --check` holds both.
+
 Only text files are here: the binary IPLs inside `models/gta3.img`, the archives and the other binary files aren't.
