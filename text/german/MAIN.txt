@@ -1,8 +1,8 @@
 # german.gxt, table MAIN: 5428 texts, in the file's order (TDAT)
 # each line: 0x<key hash> <key name, where known> = <text>; tools/gxt.py (sa_modern) compiles these back
 
-0x99BDE44E WRN2_2P = 2 Spieler - ~h~SELECT~w~-Taste drücken, um den Blick auf einen individuellen Spieler zu zentrieren.
-0x5C707A6C PU_2PLN = Beliebige Taste auf dem Analog Controller (DUALSHOCK#) oder Analog Controller (DUALSHOCK#2) in Controller-Anschluss 2 drücken, um 2-Spieler-Modus zu aktivieren.
+0x99BDE44E WRN2_2P = 2 Spieler - ~k~~CAMERA_CHANGE_VIEW_ALL_SITUATIONS~ drücken, um den Blick auf einen individuellen Spieler zu zentrieren.
+0x5C707A6C PU_2PLN = ~k~~PED_SPRINT~ auf dem Controller von Spieler 2 drücken, um den 2-Spieler-Modus zu starten. Mit nur einem Controller spielt Spieler 1 dann mit Tastatur und Maus.
 0xC31068F5         = Beliebige Taste auf dem Analog Controller (DUALSHOCK#) oder Analog Controller (DUALSHOCK#2) in Controller-Anschluss 2 drücken, um 2-Spieler-Modus zu aktivieren.
 0x7A0A4358 CINCAM  = Cinematic-Kamera~n~ (Benutze ~k~~VEHICLE_TURRETLEFT~, um die Perspektive der Cinematic-Kamera zu wechseln.)
 0x9F072B55 FEG_HOW = Um mit einer Kamera ein Foto zu machen, drücke ~k~~PED_FIREWEAPON~.
@@ -5477,3 +5477,5 @@ FED_GRD = GRAS-DISTANZ
 FED_TRV = VERKEHRSVIELFALT
 FED_KTR = VERKEHR BEHALTEN
 FED_PSV = PS2-GRAFIK
+FEC_PLY = SPIELER
+FEJ_SNS = STICK-EMPFINDLICHKEIT

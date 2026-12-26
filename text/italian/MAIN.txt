@@ -1,8 +1,8 @@
 # italian.gxt, table MAIN: 5430 texts, in the file's order (TDAT)
 # each line: 0x<key hash> <key name, where known> = <text>; tools/gxt.py (sa_modern) compiles these back
 
-0x99BDE44E WRN2_2P = 2 giocatori - Premi il ~h~tasto SELECT~w~ per centrare la visuale su un giocatore.
-0x5C707A6C PU_2PLN = Premi un tasto sul controller analogico (DUALSHOCK#) o sul controller analogico (DUALSHOCK#2) inserito nell'ingresso controller 2 per attivare una partita a due giocatori.
+0x99BDE44E WRN2_2P = 2 giocatori - Premi ~k~~CAMERA_CHANGE_VIEW_ALL_SITUATIONS~ per centrare la visuale su un giocatore.
+0x5C707A6C PU_2PLN = Premi ~k~~PED_SPRINT~ sul controller del giocatore 2 per iniziare una partita a due giocatori. Con un solo controller, il giocatore 1 gioca con tastiera e mouse.
 0xC31068F5         = Premi un tasto sul controller analogico (DUALSHOCK#) o sul controller analogico (DUALSHOCK#2) collegato all'ingresso controller 2 per iniziare una partita a due giocatori.
 0x7A0A4358 CINCAM  = Visuale dinamica~n~(Usa ~k~~VEHICLE_TURRETLEFT~ per cambiare inquadratura).
 0x9F072B55 FEG_HOW = Per scattare una foto premi ~k~~PED_FIREWEAPON~.
@@ -5479,3 +5479,5 @@ FED_GRD = DISTANZA ERBA
 FED_TRV = VARIETÀ DEL TRAFFICO
 FED_KTR = MANTIENI IL TRAFFICO
 FED_PSV = GRAFICA PS2
+FEC_PLY = GIOCATORE
+FEJ_SNS = SENSIBILITÀ LEVETTA
