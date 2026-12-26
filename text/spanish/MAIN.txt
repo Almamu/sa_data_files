@@ -1,8 +1,8 @@
 # spanish.gxt, table MAIN: 5432 texts, in the file's order (TDAT)
 # each line: 0x<key hash> <key name, where known> = <text>; tools/gxt.py (sa_modern) compiles these back
 
-0x99BDE44E WRN2_2P = 2 jugadores: pulsa el botón ~h~SELECT~w~ para alternar la atención entre un jugador individual o el otro.
-0x5C707A6C PU_2PLN = Pulsa cualquier botón del mando analógico (DUALSHOCK#) o del mando analógico (DUALSHOCK#2) en el puerto de mando 2 para activar la partida de dos jugadores.
+0x99BDE44E WRN2_2P = 2 jugadores: pulsa ~k~~CAMERA_CHANGE_VIEW_ALL_SITUATIONS~ para alternar la atención entre un jugador individual o el otro.
+0x5C707A6C PU_2PLN = Pulsa ~k~~PED_SPRINT~ en el mando del jugador 2 para empezar la partida de dos jugadores. Con un solo mando, el jugador 1 juega con el teclado y el ratón.
 0xC31068F5         = Pulsa cualquier botón del mando analógico (DUALSHOCK#) o del mando analógico (DUALSHOCK#2) en el puerto de mando 2 para activar la partida de dos jugadores.
 0x7A0A4358 CINCAM  = Cámara cinematográfica (Usa ~k~~VEHICLE_TURRETLEFT~ para cambiar el tipo de cámara cinematográfica.
 0x9F072B55 FEG_HOW = Para hacer una foto con una cámara, pulsa ~k~~PED_FIREWEAPON~.
@@ -5481,3 +5481,5 @@ FED_GRD = DISTANCIA DE HIERBA
 FED_TRV = VARIEDAD DE TRÁFICO
 FED_KTR = MANTENER TRÁFICO AL GIRAR
 FED_PSV = GRÁFICOS PS2
+FEC_PLY = JUGADOR
+FEJ_SNS = SENSIBILIDAD DEL STICK

@@ -3,8 +3,8 @@
 
 0x3FBAFCEF CRED992 = Nick Rees
 0xA6B3AD55 CRED991 = Alastair MacGregor
-0x99BDE44E WRN2_2P = 2 joueurs : appuie sur la touche ~h~SELECT~w~ pour centrer la vue sur un joueur.
-0x5C707A6C PU_2PLN = Appuyer sur une touche de la manette analogique (DUALSHOCK#) ou de la manette analogique (DUALSHOCK#2) connectée au port de manette N|2 pour activer le jeu à 2 joueurs.
+0x99BDE44E WRN2_2P = 2 joueurs : appuie sur ~k~~CAMERA_CHANGE_VIEW_ALL_SITUATIONS~ pour centrer la vue sur un joueur.
+0x5C707A6C PU_2PLN = Appuie sur ~k~~PED_SPRINT~ sur la manette du joueur 2 pour lancer le jeu à 2 joueurs. Avec une seule manette, le joueur 1 joue alors au clavier et à la souris.
 0xC31068F5         = Appuyer sur une touche de la manette analogique (DUALSHOCK#) ou de la manette analogique (DUALSHOCK#2) connectée au port de manette N|2 pour activer le jeu à 2 joueurs.
 0x7A0A4358 CINCAM  = Caméra cinématique (utilise ~k~~VEHICLE_TURRETLEFT~ pour changer le type de caméra cinématique.)
 0x9F072B55 FEG_HOW = Pour prendre une photo avec un appareil, appuie sur ~k~~PED_FIREWEAPON~.
@@ -5481,3 +5481,5 @@ FED_GRD = DISTANCE DE L'HERBE
 FED_TRV = VARIÉTÉ DU TRAFIC
 FED_KTR = GARDER LE TRAFIC
 FED_PSV = VISUELS PS2
+FEC_PLY = JOUEUR
+FEJ_SNS = SENSIBILITÉ DU STICK
