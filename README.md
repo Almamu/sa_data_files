@@ -62,4 +62,11 @@ game, which the game reads as it is.
     PS2 disc`), which has to have the listed sha256, the second makes the fix; rebase-merged, as above. sa_modern's
     `data-files.py --check` holds both.
 
+- **sa_modern's own files.** A file PC 1.0 doesn't have, which sa_modern's game reads, is here as a new file: no base,
+  and `data-files.py --check` lists it as new. Its header says what it is and how it's made.
+  - `data/prelit_buildings.dat` ([sa_modern#5993](https://github.com/Almamu/sa_modern/issues/5993)): the world models
+    whose prelight-only atomics PC 1.0's DFFs left without the building pipeline, where the PS2's DFFs (PAL
+    SLES-52541 v1.03) mark them with it. sa_modern draws them with their prelight, as the PS2 does, and lights them
+    as PC did without the file. Written by sa_modern's `tools/prelit-models.py` from both games' images.
+
 Only text files are here: the binary IPLs inside `models/gta3.img`, the archives and the other binary files aren't.
