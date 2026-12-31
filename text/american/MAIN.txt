@@ -5566,3 +5566,4 @@ POV_FXM = FX memory (KB)
 POV_EXP = Explosions
 POV_FIR = Fires
 0x39F77E67 FES_MMS = Some mod content in this save is missing. See the Mods window (F10) for details.
+0x14D70AF5 FES_NAD = No audio device could be opened: playing without sound.

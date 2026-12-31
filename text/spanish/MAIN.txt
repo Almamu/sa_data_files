@@ -5569,3 +5569,4 @@ POV_FXM = Memoria FX (KB)
 POV_EXP = Explosiones
 POV_FIR = Incendios
 0x39F77E67 FES_MMS = Falta contenido de mods de esta partida. Consulta la ventana Mods (F10) para más detalles.
+0x14D70AF5 FES_NAD = No se ha podido abrir ningún dispositivo de audio: se juega sin sonido.
