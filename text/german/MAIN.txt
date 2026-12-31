@@ -5567,3 +5567,4 @@ POV_FIR = Feuer
 0x39F77E67 FES_MMS = Mod-Inhalte dieses Spielstands fehlen. Details im Mods-Fenster (F10).
 FED_RSQ = Diese Änderungen werden nach einem Neustart wirksam. Jetzt neu starten?
 FED_RSW = Diese Änderungen werden nach einem Neustart wirksam. Jetzt neu starten? Alle Daten seit dem letzten Speichern gehen verloren.
+0x14D70AF5 FES_NAD = Es konnte kein Audiogerät geöffnet werden: Spiel ohne Ton.
