@@ -5569,3 +5569,4 @@ POV_FIR = Incendi
 0x39F77E67 FES_MMS = Mancano alcuni contenuti mod di questo salvataggio. Vedi la finestra Mod (F10) per i dettagli.
 FED_RSQ = Queste modifiche avranno effetto dopo il riavvio. Vuoi riavviare ora?
 FED_RSW = Queste modifiche avranno effetto dopo il riavvio. Vuoi riavviare ora? Tutti i progressi ottenuti dopo l'ultimo salvataggio andranno persi.
+0x14D70AF5 FES_NAD = Impossibile aprire un dispositivo audio: si gioca senza audio.
