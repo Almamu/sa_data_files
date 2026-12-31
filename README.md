@@ -41,7 +41,8 @@ player's own game, which the game reads as it is.
   "base: " commit adds the entry as it is, whose sha256 has to be the listed one, and the next commit makes the fix.
   sa_modern's `tools/binipl.py` shows a binary IPL as text: with `git config diff.binipl.textconv "python3
   <sa_modern>/tools/binipl.py dump"` (`.gitattributes` names the driver for `*.ipl`), `git diff` and `git log -p`
-  show its records.
+  show its records; with `git config diff.rwassets.textconv "python3 <sa_modern>/tools/rwassets.py dump"`, a `.txd`'s
+  textures (name, format, size, the sha1 of the data) and a `.dff`'s materials' texture names.
 - **Releases:** sa_modern pins this repository and puts `resourcepacks/` in each release archive as it is here, so
   unpacking the release into the game's folder installs the packs (gtasamf reads `<game folder>/resourcepacks/`),
   and so does copying the folder there by hand. `data/prelit_buildings.dat`, sa_modern's own file, the texts

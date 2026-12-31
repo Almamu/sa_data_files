@@ -1,0 +1,12 @@
+# sa_modern's map fixes (sa_data_files): texture dictionaries given a parent that has the textures
+# their models name and their own lacks (sa_modern#5731; tools/missing-textures.py --plan)
+txdp
+cspolic, cspolicesa
+cswuzchair, cswzkitch
+gta_rockcuntry, hosbibal2sfw
+lodcunty, rockdetail
+lodxrefhse1, vgwesthseing1
+nitewin_las, nitelites_lae2
+subpen2_sfse, ballysesc01
+sunstr_lawn, nitelites_lae2
+end
