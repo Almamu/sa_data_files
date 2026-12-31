@@ -5566,3 +5566,5 @@ POV_FXM = FX memory (KB)
 POV_EXP = Explosions
 POV_FIR = Fires
 0x39F77E67 FES_MMS = Some mod content in this save is missing. See the Mods window (F10) for details.
+FED_RSQ = These changes take effect after a restart. Restart now?
+FED_RSW = These changes take effect after a restart. Restart now? All progress since the last save game will be lost.
