@@ -6,8 +6,9 @@ the decision makers, `effects.fxp`, `stream.ini`...) and to its texts, shipped w
 the scripts).
 
 **Only the files a fix or a feature changes are here** (sa_modern#5955). Each of them is whole, the 1.0 file with the
-change, and the releases ship it whole, replacing the player's own copy. Every other file comes from the player's own
-game, which the game reads as it is.
+change, and the releases ship it whole: the data files in the resource packs below, which the game reads in place of
+the player's own copy, the texts and sa_modern's own files over the player's. Every other file comes from the
+player's own game, which the game reads as it is.
 
 - **The base** is in the history, tagged `pc-1.0` (the first commit, `v1.0-base`, had only the .dat/.ide/.ipl files; the
   second added the other text files): the 269 files exactly as PC 1.0 ships them, byte for byte (CRLF line ends kept:
@@ -18,12 +19,33 @@ game, which the game reads as it is.
   and where it was found. Keep the files' CRLF line ends and the game's own formatting.
   - A fix to a file that is in the tree is one commit (squash-merged).
   - **A fix to a file that isn't in the tree yet is "base, then fix":** the pull request's first commit adds the 1.0 file
-    as it is (`git show pc-1.0:<path> > <path>`, subject `base: <path> from pc-1.0`), the second makes the fix, so
+    as it is, at its place in its pack (`git show pc-1.0:data/<path> > "resourcepacks/<pack>/data/<path>"`, subject
+    `base: <path> from pc-1.0`), the second makes the fix, so
     that the second's diff is the fix. These pull requests are rebase-merged, keeping both commits. sa_modern's CI holds
     every file in the tree to differ from its 1.0 file, and its `data-files.py --diff` shows each against it.
-- **Releases:** sa_modern pins this repository and puts the files of the tree in each release archive at their paths in
-  the game's folder, to be copied over the game's own.
+- **The resource packs**: the fixed files are laid out as [gtasamf](https://github.com/Almamu/gtasa-multiplatform-modding)
+  resource packs, ready to drag and drop, under `resourcepacks/`:
+  - `resourcepacks/sa_modern fixes/`: the fixes that hold for any map (`data/timecyc.dat`, `data/object.dat`,
+    `data/peds.ide`);
+  - `resourcepacks/sa_modern map fixes/`: the fixes of PC's map (its `.ide` and `.ipl` files, the binary IPLs, models
+    and textures of `models/gta3.img`, `gta_int.img` and `cutscene.img`). Its `pack.ini` says `requires = pc-map`, so
+    sa_modern refuses it while the PS2 disc's map is in use.
 
+  Inside a pack each file sits at its path in the game's folder (`data/maps/interior/gen_int5.ide`), and an archive's
+  entry under a folder named like its archive (`models/gta3.img/countn2_stream1.ipl`), as gtasamf matches files by
+  name. A text data file one pack has replaces the game's whole; the same file in several packs (a player's mod too)
+  is merged as gtasamf's data-file rules say. The players' switch in gtasamf's Mods window turns a pack off.
+- **Archive entries** (binary IPLs, `.dff`, `.txd`, `.col`) are stored as the archive has them, whole (a whole number
+  of 2048-byte sectors). Their base is the player's own archive, which isn't here: `archives.sha256` lists the sha256
+  of every entry of PC 1.0's `gta3.img`, `gta_int.img` and `cutscene.img`. Each one is "base, then fix": its
+  "base: " commit adds the entry as it is, whose sha256 has to be the listed one, and the next commit makes the fix.
+  sa_modern's `tools/binipl.py` shows a binary IPL as text: with `git config diff.binipl.textconv "python3
+  <sa_modern>/tools/binipl.py dump"` (`.gitattributes` names the driver for `*.ipl`), `git diff` and `git log -p`
+  show its records.
+- **Releases:** sa_modern pins this repository and puts `resourcepacks/` in each release archive as it is here, so
+  unpacking the release into the game's folder installs the packs (gtasamf reads `<game folder>/resourcepacks/`),
+  and so does copying the folder there by hand. `data/prelit_buildings.dat`, sa_modern's own file, the texts
+  and the `ps2/` set are copied into the game's folder as before.
 - **The game's texts** (`text/american.gxt`, `french.gxt`, `german.gxt`, `italian.gxt`, `spanish.gxt`) are kept as
   sources, under `text/<language>/`: one file per GXT table (`MAIN.txt` and the mission tables, `AMBULAE.txt`...),
   UTF-8, one text a line in the file's order, `0x<key hash> <key name> = <text>`. The key names are the ones the game's
@@ -69,4 +91,4 @@ game, which the game reads as it is.
     SLES-52541 v1.03) mark them with it. sa_modern draws them with their prelight, as the PS2 does, and lights them
     as PC did without the file. Written by sa_modern's `tools/prelit-models.py` from both games' images.
 
-Only text files are here: the binary IPLs inside `models/gta3.img`, the archives and the other binary files aren't.
+No archive is here, only the entries a fix changes, inside the map fixes pack.
