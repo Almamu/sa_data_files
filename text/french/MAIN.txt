@@ -5571,3 +5571,4 @@ POV_FIR = Incendies
 0x39F77E67 FES_MMS = Du contenu de mod de cette sauvegarde est absent. Voir la fenêtre Mods (F10) pour plus de détails.
 FED_RSQ = Ces modifications prendront effet après un redémarrage. Redémarrer maintenant ?
 FED_RSW = Ces modifications prendront effet après un redémarrage. Redémarrer maintenant ? Toute ta progression depuis la dernière sauvegarde sera perdue.
+0x14D70AF5 FES_NAD = Aucun périphérique audio n'a pu être ouvert : le jeu continue sans son.
