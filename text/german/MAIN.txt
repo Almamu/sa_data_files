@@ -5564,3 +5564,4 @@ POV_FXP = FX-Partikel
 POV_FXM = FX-Speicher (KB)
 POV_EXP = Explosionen
 POV_FIR = Feuer
+0x39F77E67 FES_MMS = Mod-Inhalte dieses Spielstands fehlen und wurden ausgeblendet:

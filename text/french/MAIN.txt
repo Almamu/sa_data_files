@@ -5568,3 +5568,4 @@ POV_FXP = Particules FX
 POV_FXM = Mémoire FX (Ko)
 POV_EXP = Explosions
 POV_FIR = Incendies
+0x39F77E67 FES_MMS = Du contenu de mod de cette sauvegarde est absent, il a été masqué :
