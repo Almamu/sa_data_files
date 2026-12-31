@@ -2,3 +2,6 @@
 * -text
 # a binary IPL shown as its records (sa_modern's tools/binipl.py dump: README, "Archive entries")
 *.ipl diff=binipl
+# a texture dictionary's textures and a model's materials as text (sa_modern's tools/rwassets.py dump: README, "Archive entries")
+*.txd diff=rwassets
+*.dff diff=rwassets
