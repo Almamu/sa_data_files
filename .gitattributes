@@ -1,2 +1,4 @@
 # The files are kept byte for byte as the game reads them (CRLF line ends included)
 * -text
+# a binary IPL shown as its records (sa_modern's tools/binipl.py dump: README, "Archive entries")
+*.ipl diff=binipl
