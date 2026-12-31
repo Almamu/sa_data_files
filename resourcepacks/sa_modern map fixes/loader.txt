@@ -1,0 +1,2 @@
+; gtasamf loader lines (modloader's convention): the .ide of the txdp parents that sa_modern#5731 adds
+IDE DATA/MAPS/sa_modern_txdp.ide
