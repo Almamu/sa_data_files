@@ -45,8 +45,8 @@ player's own game, which the game reads as it is.
   textures (name, format, size, the sha1 of the data) and a `.dff`'s materials' texture names.
 - **Releases:** sa_modern pins this repository and puts `resourcepacks/` in each release archive as it is here, so
   unpacking the release into the game's folder installs the packs (gtasamf reads `<game folder>/resourcepacks/`),
-  and so does copying the folder there by hand. `data/prelit_buildings.dat`, sa_modern's own file, the texts
-  and the `ps2/` set are copied into the game's folder as before.
+  and so does copying the folder there by hand. The texts and the `ps2/` set are copied into the game's folder
+  as before.
 - **The game's texts** (`text/american.gxt`, `french.gxt`, `german.gxt`, `italian.gxt`, `spanish.gxt`) are kept as
   sources, under `text/<language>/`: one file per GXT table (`MAIN.txt` and the mission tables, `AMBULAE.txt`...),
   UTF-8, one text a line in the file's order, `0x<key hash> <key name> = <text>`. The key names are the ones the game's
@@ -85,11 +85,8 @@ player's own game, which the game reads as it is.
     PS2 disc`), which has to have the listed sha256, the second makes the fix; rebase-merged, as above. sa_modern's
     `data-files.py --check` holds both.
 
-- **sa_modern's own files.** A file PC 1.0 doesn't have, which sa_modern's game reads, is here as a new file: no base,
-  and `data-files.py --check` lists it as new. Its header says what it is and how it's made.
-  - `data/prelit_buildings.dat` ([sa_modern#5993](https://github.com/Almamu/sa_modern/issues/5993)): the world models
-    whose prelight-only atomics PC 1.0's DFFs left without the building pipeline, where the PS2's DFFs (PAL
-    SLES-52541 v1.03) mark them with it. sa_modern draws them with their prelight, as the PS2 does, and lights them
-    as PC did without the file. Written by sa_modern's `tools/prelit-models.py` from both games' images.
+- **sa_modern's own files.** A file PC 1.0 doesn't have, which sa_modern's game reads, would be here as a new file:
+  no base, and `data-files.py --check` lists it as new. Its header says what it is and how it's made. There's none
+  now: `data/prelit_buildings.dat` (sa_modern#5993) was removed with the feature that read it (sa_modern#6245).
 
 No archive is here, only the entries a fix changes, inside the map fixes pack.
